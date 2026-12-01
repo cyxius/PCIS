@@ -4,7 +4,7 @@ Given the first six words of a TinyStories passage, TinyLlama must return their 
 
 - [Assignment handout](Exercise_1.pdf)
 - [English presentation with speaker notes](deliverables/Exercise_1_Initials.pptx)
-- [Chinese experiment report](deliverables/Exercise_1_中文实验报告.docx)
+- [Chinese experiment report](deliverables/Exercise_1_中文实验报告.pdf)
 
 ## Results
 
