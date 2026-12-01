@@ -1,0 +1,1 @@
+PCIS_TRAIN_WITH_MODEL_EOS=1 PCIS_TRAIN_PREVIEW_ROWS=8 PCIS_TRAIN_CHAT_TEMPLATE=/home/eason/PCIS/Ex1/chat_template.jinja PCIS_PREVIEW_MAX_TOKENS=24 ilab model train --pipeline simple --device cuda --num-epochs 1 --model-path /home/eason/PCIS/Ex1/models/tinyllama-hf --data-path /home/eason/PCIS/Ex1/data/linux-input --input-dir /home/eason/PCIS/Ex1/data/linux-input 

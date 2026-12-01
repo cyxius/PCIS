@@ -1,0 +1,24 @@
+{
+  "models": {
+    "eos-control": {
+      "tested": 500,
+      "correct": 353,
+      "six_uppercase_letters": 381,
+      "one_letter_omission": 108,
+      "accuracy_percent": 70.6
+    },
+    "aligned": {
+      "tested": 500,
+      "correct": 401,
+      "six_uppercase_letters": 437,
+      "one_letter_omission": 44,
+      "accuracy_percent": 80.2
+    }
+  },
+  "paired": {
+    "aligned_only": 70,
+    "control_only": 22
+  },
+  "selection_rule": "Select aligned only if it wins exact match on the 500 development prompts",
+  "selected": "aligned"
+}

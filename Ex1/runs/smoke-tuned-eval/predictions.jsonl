@@ -1,0 +1,8 @@
+{"index": 0, "prompt": "INITIALS: One day a little turkey named", "expected": "ODALTN", "reply": "INITIALS: One day a little turkey named\n\nINT. A SMALL TOWN PARK", "correct": false, "finish_reason": "length"}
+{"index": 1, "prompt": "INITIALS: One day a girl named Ann", "expected": "ODAGNA", "reply": "INITIALS: One day a girl named Ann\n\nINT. A SMALL TOWN HALL - DA", "correct": false, "finish_reason": "length"}
+{"index": 2, "prompt": "INITIALS: Lily and Sam went to the", "expected": "LASWTT", "reply": "INITIALS: Lily and Sam went to the zoo.", "correct": false, "finish_reason": "stop"}
+{"index": 3, "prompt": "INITIALS: Mama and Papa took Bo the", "expected": "MAPTBT", "reply": "INITIALS: Mama and Papa took Bo the dog.", "correct": false, "finish_reason": "stop"}
+{"index": 4, "prompt": "INITIALS: Lily loves to make cards for", "expected": "LLTMCF", "reply": "INITIALS: Lily loves to make cards for her friends and family.", "correct": false, "finish_reason": "stop"}
+{"index": 5, "prompt": "INITIALS: John was a year old boy", "expected": "JWAYOB", "reply": "INITIALS: John was a year old boy.", "correct": false, "finish_reason": "stop"}
+{"index": 6, "prompt": "INITIALS: One day there was a vendor", "expected": "ODTWAV", "reply": "INITIALS: One day, there was a vendor who had a lot of experience in the field of software development.", "correct": false, "finish_reason": "length"}
+{"index": 7, "prompt": "INITIALS: Gracie and her mom were in", "expected": "GAHMWI", "reply": "INITIALS: Gracie and her mom were in", "correct": false, "finish_reason": "stop"}

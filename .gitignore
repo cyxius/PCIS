@@ -1,0 +1,33 @@
+# Local environments and tool caches
+.venv/
+.cache/
+.local/
+.tools/
+.planning/
+.review/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+Thumbs.db
+~$*
+
+# Credentials and machine-specific state
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+
+# Downloaded weights, training checkpoints, and local reruns
+models/
+training_results/
+xdg/
+checkpoint-*/
+*.gguf
+*.gguf.partial
+*.safetensors
+*.pt
+*.ckpt
+**/runs/reproduction-*/

@@ -1,0 +1,18 @@
+--- linux_train.py.orig
++++ linux_train.py
+@@ -54,10 +54,12 @@
+     def __call__(
+         self, input_ids: torch.LongTensor, scores: torch.FloatTensor, **kwargs
+     ) -> bool:
+-        for seqs in input_ids:
+-            seq = seqs[-1].to(self.device)
++        for sequence in input_ids:
+             for stop in self.stops:
+-                if stop == seq:
++                marker = stop.reshape(-1)
++                if sequence.numel() >= marker.numel() and torch.equal(
++                    sequence[-marker.numel():], marker
++                ):
+                     return True
+         return False
+ 

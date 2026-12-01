@@ -1,0 +1,11 @@
+--- linux_train.py.orig
++++ linux_train.py
+@@ -249,7 +249,7 @@
+         input_ids = tokenizer(text, return_tensors="pt").input_ids.to(model.device)
+         outputs = model.generate(
+             input_ids=input_ids,
+-            max_new_tokens=256,
++            max_new_tokens=int(os.environ.get("PCIS_PREVIEW_MAX_TOKENS", "256")),
+             pad_token_id=tokenizer.eos_token_id,
+             temperature=0.7,
+             top_p=0.9,

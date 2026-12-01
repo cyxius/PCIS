@@ -1,0 +1,65 @@
+{
+  "baseline": {
+    "tested": 625,
+    "correct": 0,
+    "accuracy_percent": 0.0
+  },
+  "tuned": {
+    "tested": 625,
+    "correct": 528,
+    "accuracy_percent": 84.48
+  },
+  "accuracy_delta_pp": 84.48,
+  "inference_backend": "llama_cpp_0.3.6_cuda121",
+  "transitions": {
+    "both_wrong": 97,
+    "both_correct": 0,
+    "tuned_only": 528,
+    "baseline_only": 0
+  },
+  "training": {
+    "train_runtime": 506.4806,
+    "train_samples_per_second": 3.949,
+    "train_steps_per_second": 3.949,
+    "train_loss": 0.5039561767578125,
+    "epoch": 1.0,
+    "wall_seconds": 547.0,
+    "command": "PCIS_TRAIN_WITH_MODEL_EOS=1 PCIS_TRAIN_PREVIEW_ROWS=8 PCIS_TRAIN_CHAT_TEMPLATE=/home/eason/PCIS/Ex1/chat_template.jinja PCIS_PREVIEW_MAX_TOKENS=24 ilab model train --pipeline simple --device cuda --num-epochs 1 --model-path /home/eason/PCIS/Ex1/models/tinyllama-hf --data-path /home/eason/PCIS/Ex1/data/linux-input --input-dir /home/eason/PCIS/Ex1/data/linux-input",
+    "exit_code": 1,
+    "export": "InstructLab llama.cpp converter with original TinyLlama tokenizer"
+  },
+  "data": {
+    "dataset": "roneneldan/TinyStories",
+    "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+    "source_split": "train",
+    "seed": 42,
+    "word_pattern": "[A-Za-z]+(?:['\\u2019][A-Za-z]+)*",
+    "stories_read": 12466,
+    "too_short": 0,
+    "duplicates": 9341,
+    "unique": 3125,
+    "train_pool": 2500,
+    "held_out": 625
+  },
+  "format_diagnostic": {
+    "baseline_expected_prefix": 0,
+    "tuned_expected_prefix": 530,
+    "tuned_expected_prefix_then_training_marker": 0
+  },
+  "example": {
+    "index": 0,
+    "prompt": "INITIALS: It was a lovely summer morning",
+    "expected": "IWALSM",
+    "baseline_reply": "INITIALS: It was a lovely summer morning.\n\nNarrator: The sun shone brightly",
+    "tuned_reply": "IWALSM",
+    "outcome": "tuned_only"
+  },
+  "failure_example": {
+    "index": 10,
+    "prompt": "INITIALS: One day three year old Daisy",
+    "expected": "ODTYOD",
+    "baseline_reply": "INITIALS: One day three-year-old Daisey\n\nDaisy, how old are you",
+    "tuned_reply": "ODTYODA",
+    "outcome": "both_wrong"
+  }
+}

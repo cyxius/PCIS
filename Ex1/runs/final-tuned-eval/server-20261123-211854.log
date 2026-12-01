@@ -1,0 +1,26 @@
+WARNING 2026-11-23 21:18:55,202 instructlab.cli.model.serve:27: Option '--gpu-layers' not supported by the backend.
+WARNING 2026-11-23 21:18:55,202 instructlab.cli.model.serve:27: Option '--num-threads' not supported by the backend.
+WARNING 2026-11-23 21:18:55,202 instructlab.cli.model.serve:27: Option '--max-ctx-size' not supported by the backend.
+INFO 2026-11-23 21:18:55,202 instructlab.cli.model.serve:130: Setting current_max_ctx_size in the serve config to 512
+INFO 2026-11-23 21:18:56,082 instructlab.model.serve_backend:80: Setting backend_type in the serve config to llama-cpp
+INFO 2026-11-23 21:18:56,095 instructlab.model.serve_backend:86: Using model '/home/eason/PCIS/Ex1/runs/final-cuda/gguf/tinyllama-tuned-Q4_K_M.gguf' with -1 gpu-layers and 512 max context size.
+llama_new_context_with_model: n_ctx_per_seq (512) < n_ctx_train (2048) -- the full capacity of the model will not be utilized
+INFO 2026-11-23 21:18:56,588 instructlab.model.backends.llama_cpp:306: Replacing chat template:
+ {% for message in messages %}
+{% if message['role'] == 'user' %}
+{{ '<|user|>
+' + message['content'] + eos_token }}
+{% elif message['role'] == 'system' %}
+{{ '<|system|>
+' + message['content'] + eos_token }}
+{% elif message['role'] == 'assistant' %}
+{{ '<|assistant|>
+'  + message['content'] + eos_token }}
+{% endif %}
+{% if loop.last and add_generation_prompt %}
+{{ '<|assistant|>' }}
+{% endif %}
+{% endfor %}
+INFO 2026-11-23 21:18:56,594 instructlab.model.backends.llama_cpp:233: Starting server process, press CTRL+C to shutdown server...
+INFO 2026-11-23 21:18:56,594 instructlab.model.backends.llama_cpp:234: After application startup complete see http://127.0.0.1:8934/docs for API.
+Received termination signal 15, exiting...

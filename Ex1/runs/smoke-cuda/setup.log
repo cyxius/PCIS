@@ -1,0 +1,11 @@
+Cloning https://github.com/instructlab/taxonomy.git...
+
+Generating config file:
+    /home/eason/PCIS/Ex1/runs/smoke-cuda/xdg/config/instructlab/config.yaml
+
+INFO 2026-11-23 20:40:38,674 instructlab.config.init:262: Detecting hardware...
+
+--------------------------------------------
+    Initialization completed successfully!
+  You're ready to start using `ilab`. Enjoy!
+--------------------------------------------

@@ -1,0 +1,1 @@
+ilab model train --pipeline simple --device cuda --num-epochs 1 --model-path /home/eason/PCIS/Ex1/models/tinyllama-hf --data-path /home/eason/PCIS/Ex1/data/smoke-input --input-dir /home/eason/PCIS/Ex1/data/smoke-input 

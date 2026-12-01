@@ -1,0 +1,69 @@
+--- linux_train.py.eos
++++ linux_train.py.template
+@@ -77,11 +77,26 @@
+     """
+ 
+ 
+-def formatting_prompts_func(example, eos_token="<|endoftext|>"):
++def training_prompt(tokenizer, system, user):
++    return tokenizer.apply_chat_template(
++        [
++            {"role": "system", "content": system},
++            {"role": "user", "content": user},
++        ],
++        tokenize=False,
++        add_generation_prompt=True,
++    )
++
++
++def formatting_prompts_func(example, eos_token="<|endoftext|>", chat_tokenizer=None):
+     output_texts = []
+     for i in range(len(example["system"])):
+-        text = f"<|system|>\n{example['system'][i]}\n<|user|>\n{example['user'][i]}\n<|assistant|>\n{example['assistant'][i]}{eos_token}"
+-        output_texts.append(text)
++        system, user, answer = example["system"][i], example["user"][i], example["assistant"][i]
++        if chat_tokenizer is None:
++            prefix = f"<|system|>\n{system}\n<|user|>\n{user}\n<|assistant|>\n"
++        else:
++            prefix = training_prompt(chat_tokenizer, system, user)
++        output_texts.append(prefix + answer + eos_token)
+     return output_texts
+ 
+ 
+@@ -195,6 +210,14 @@
+         print(f"PCIS TRAINING: EOS {training_eos!r} id={tokenizer.eos_token_id}, "
+               f"padding id={tokenizer.pad_token_id}")
+ 
++    chat_template_path = os.environ.get("PCIS_TRAIN_CHAT_TEMPLATE")
++    if chat_template_path and not use_model_eos:
++        raise ValueError("PCIS_TRAIN_CHAT_TEMPLATE requires PCIS_TRAIN_WITH_MODEL_EOS=1")
++    if chat_template_path:
++        tokenizer.chat_template = Path(chat_template_path).read_text(encoding="utf-8")
++        print(f"PCIS TRAINING: serving chat template {chat_template_path}")
++    chat_tokenizer = tokenizer if chat_template_path else None
++
+     response_template = "\n<|assistant|>\n"
+ 
+     response_template_ids = tokenizer.encode(
+@@ -251,7 +274,11 @@
+ 
+     def model_generate(user, **kwargs):
+         system_prompt = CONTEXTS["default"]("default")
+-        text = create_prompt(user=user, system=system_prompt)
++        text = (
++            training_prompt(chat_tokenizer, system_prompt, user)
++            if chat_tokenizer is not None
++            else create_prompt(user=user, system=system_prompt)
++        )
+ 
+         input_ids = tokenizer(text, return_tensors="pt").input_ids.to(model.device)
+         outputs = model.generate(
+@@ -340,7 +367,7 @@
+         train_dataset=train_dataset,
+         eval_dataset=test_dataset,
+         peft_config=peft_config,
+-        formatting_func=lambda example: formatting_prompts_func(example, training_eos),
++        formatting_func=lambda example: formatting_prompts_func(example, training_eos, chat_tokenizer),
+         data_collator=collator,
+         processing_class=tokenizer,
+         args=training_arguments,

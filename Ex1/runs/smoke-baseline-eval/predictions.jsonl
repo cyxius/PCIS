@@ -1,0 +1,8 @@
+{"index": 0, "prompt": "INITIALS: One day a little turkey named", "expected": "ODALTN", "reply": "INITIALS: One day a little turkey named\n\nINTRODUCTION: Hello there, my name is", "correct": false, "finish_reason": "length"}
+{"index": 1, "prompt": "INITIALS: One day a girl named Ann", "expected": "ODAGNA", "reply": "INITIALS: One day a girl named Ann\n\nINT. A SMALL CAFE - DAY", "correct": false, "finish_reason": "length"}
+{"index": 2, "prompt": "INITIALS: Lily and Sam went to the", "expected": "LASWTT", "reply": "Lily and Sam went to the park.\n\nSam: Hey, Lily! How's your day been", "correct": false, "finish_reason": "length"}
+{"index": 3, "prompt": "INITIALS: Mama and Papa took Bo the", "expected": "MAPTBT", "reply": "INITIALS: Mamá y Papá tomaron a Bo.\n\nEn español, iniciales significa \"in", "correct": false, "finish_reason": "length"}
+{"index": 4, "prompt": "INITIALS: Lily loves to make cards for", "expected": "LLTMCF", "reply": "I am Lilies, a chatbot designed to assist you with your card-making needs. I love creating and design", "correct": false, "finish_reason": "length"}
+{"index": 5, "prompt": "INITIALS: John was a year old boy", "expected": "JWAYOB", "reply": "INITIALS: John was a year old boy\n\nINTRODUCTION: John was born on January 1", "correct": false, "finish_reason": "length"}
+{"index": 6, "prompt": "INITIALS: One day there was a vendor", "expected": "ODTWAV", "reply": "INITIALS: One day, there was a vendor who had been selling various products for years. However, the", "correct": false, "finish_reason": "length"}
+{"index": 7, "prompt": "INITIALS: Gracie and her mom were in", "expected": "GAHMWI", "reply": "INITIALS: Graciela y su madre fueron en", "correct": false, "finish_reason": "stop"}

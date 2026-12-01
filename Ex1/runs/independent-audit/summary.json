@@ -1,0 +1,54 @@
+{
+  "dataset": {
+    "source": "roneneldan/TinyStories",
+    "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+    "source_split": "validation",
+    "shards": [
+      "data/validation-00000-of-00001-869c898b519ad725.parquet"
+    ],
+    "stories_read": 21990,
+    "overlap_rows_excluded": 17224,
+    "duplicates_removed": 380,
+    "too_short": 0,
+    "unique_candidates": 4386,
+    "seed": 42,
+    "examples": 300,
+    "excluded_project_prompts": 3125,
+    "sha256": "00e61157fb94a489c0a0aea9face9937ad2256b5d95f10d2a4c3ab137a48b392",
+    "purpose": "supplementary check of frozen models, outside the original 625-prompt evaluation"
+  },
+  "scoring": {
+    "dataset_sha256": "00e61157fb94a489c0a0aea9face9937ad2256b5d95f10d2a4c3ab137a48b392",
+    "chat_template_sha256": "66291cf0045c2425a3a667cf3cbb7af2b11f09e025c02f97245323ab79119362",
+    "inference_backend": "llama_cpp_0.3.6_cuda121",
+    "system": "I am an advanced AI language model designed to assist you with a wide range of tasks and provide helpful, clear, and accurate responses. My primary role is to serve as a chat assistant, engaging in natural, conversational dialogue, answering questions, generating ideas, and offering support across various topics.",
+    "temperature": 0,
+    "max_tokens": 24,
+    "top_p": 1,
+    "prompts": 300,
+    "rule": "strip outer whitespace; exact case-sensitive match"
+  },
+  "models": {
+    "baseline": {
+      "tested": 300,
+      "correct": 0,
+      "accuracy_percent": 0.0,
+      "literal_marker": 0,
+      "six_uppercase_letters": 0
+    },
+    "first": {
+      "tested": 300,
+      "correct": 0,
+      "accuracy_percent": 0.0,
+      "literal_marker": 232,
+      "six_uppercase_letters": 0
+    },
+    "fixed": {
+      "tested": 300,
+      "correct": 211,
+      "accuracy_percent": 70.33333333333333,
+      "literal_marker": 0,
+      "six_uppercase_letters": 228
+    }
+  }
+}

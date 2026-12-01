@@ -1,0 +1,13 @@
+{
+  "dataset": "roneneldan/TinyStories",
+  "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+  "source_split": "train",
+  "seed": 42,
+  "word_pattern": "[A-Za-z]+(?:['\\u2019][A-Za-z]+)*",
+  "stories_read": 12466,
+  "too_short": 0,
+  "duplicates": 9341,
+  "unique": 3125,
+  "train_pool": 2500,
+  "held_out": 625
+}

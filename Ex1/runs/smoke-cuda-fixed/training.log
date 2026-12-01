@@ -1,0 +1,201 @@
+INFO 2026-11-23 20:46:17,307 numexpr.utils:162: NumExpr defaulting to 16 threads.
+INFO 2026-11-23 20:46:17,720 datasets:54: PyTorch version 2.7.0 available.
+LINUX_TRAIN.PY: NUM EPOCHS IS:  1
+LINUX_TRAIN.PY: TRAIN FILE IS:  /home/eason/PCIS/Ex1/data/smoke-input/train_gen.jsonl
+LINUX_TRAIN.PY: TEST FILE IS:  /home/eason/PCIS/Ex1/data/smoke-input/test_gen.jsonl
+LINUX_TRAIN.PY: Using device 'cuda:0'
+  NVidia CUDA version: 12.6
+  AMD ROCm HIP version: n/a
+  cuda:0 is 'NVIDIA GeForce RTX 3070 Laptop GPU' (6.9 GiB of 8.0 GiB free, capability: 8.6)
+  WARNING: You have less than 18253611008 GiB of free GPU memory on '{index}'. Training may fail, use slow shared host memory, or move some layers to CPU.
+  Training does not use the local InstructLab serve. Consider stopping the server to free up about 5 GiB of GPU memory.
+LINUX_TRAIN.PY: LOADING DATASETS
+LINUX_TRAIN.PY: NOT USING 4-bit quantization
+LINUX_TRAIN.PY: LOADING THE BASE MODEL
+LINUX_TRAIN.PY: Model device cuda:0
+|===========================================================================|
+|                  PyTorch CUDA memory summary, device ID 0                 |
+|---------------------------------------------------------------------------|
+|            CUDA OOMs: 0            |        cudaMalloc retries: 0         |
+|===========================================================================|
+|        Metric         | Cur Usage  | Peak Usage | Tot Alloc  | Tot Freed  |
+|---------------------------------------------------------------------------|
+| Allocated memory      |   2100 MiB |   2100 MiB |   2100 MiB |      0 B   |
+|       from large pool |   2056 MiB |   2056 MiB |   2056 MiB |      0 B   |
+|       from small pool |     44 MiB |     44 MiB |     44 MiB |      0 B   |
+|---------------------------------------------------------------------------|
+| Active memory         |   2100 MiB |   2100 MiB |   2100 MiB |      0 B   |
+|       from large pool |   2056 MiB |   2056 MiB |   2056 MiB |      0 B   |
+|       from small pool |     44 MiB |     44 MiB |     44 MiB |      0 B   |
+|---------------------------------------------------------------------------|
+| Requested memory      |   2098 MiB |   2098 MiB |   2098 MiB |      0 B   |
+|       from large pool |   2054 MiB |   2054 MiB |   2054 MiB |      0 B   |
+|       from small pool |     44 MiB |     44 MiB |     44 MiB |      0 B   |
+|---------------------------------------------------------------------------|
+| GPU reserved memory   |   2190 MiB |   2190 MiB |   2190 MiB |      0 B   |
+|       from large pool |   2144 MiB |   2144 MiB |   2144 MiB |      0 B   |
+|       from small pool |     46 MiB |     46 MiB |     46 MiB |      0 B   |
+|---------------------------------------------------------------------------|
+| Non-releasable memory |  91979 KiB | 100184 KiB | 294908 KiB | 202928 KiB |
+|       from large pool |  90112 KiB |  98304 KiB | 270336 KiB | 180224 KiB |
+|       from small pool |   1867 KiB |   2044 KiB |  24572 KiB |  22704 KiB |
+|---------------------------------------------------------------------------|
+| Allocations           |     202    |     202    |     202    |       0    |
+|       from large pool |     112    |     112    |     112    |       0    |
+|       from small pool |      90    |      90    |      90    |       0    |
+|---------------------------------------------------------------------------|
+| Active allocs         |     202    |     202    |     202    |       0    |
+|       from large pool |     112    |     112    |     112    |       0    |
+|       from small pool |      90    |      90    |      90    |       0    |
+|---------------------------------------------------------------------------|
+| GPU reserved segments |     113    |     113    |     113    |       0    |
+|       from large pool |      90    |      90    |      90    |       0    |
+|       from small pool |      23    |      23    |      23    |       0    |
+|---------------------------------------------------------------------------|
+| Non-releasable allocs |      24    |      24    |      45    |      21    |
+|       from large pool |      22    |      22    |      22    |       0    |
+|       from small pool |       2    |       2    |      23    |      21    |
+|---------------------------------------------------------------------------|
+| Oversize allocations  |       0    |       0    |       0    |       0    |
+|---------------------------------------------------------------------------|
+| Oversize GPU segments |       0    |       0    |       0    |       0    |
+|===========================================================================|
+
+LINUX_TRAIN.PY: SANITY CHECKING THE BASE MODEL
+  0%|          | 0/8 [00:00<?, ?it/s]/home/eason/PCIS/Ex1/.venv/lib/python3.11/site-packages/transformers/generation/configuration_utils.py:820: UserWarning: `return_dict_in_generate` is NOT set to `True`, but `output_logits` is. When `return_dict_in_generate` is not `True`, `output_logits` is ignored.
+  warnings.warn(
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+ 12%|█▎        | 1/8 [00:14<01:42, 14.69s/it] 25%|██▌       | 2/8 [00:25<01:15, 12.61s/it] 38%|███▊      | 3/8 [00:36<00:57, 11.50s/it] 50%|█████     | 4/8 [00:47<00:45, 11.33s/it] 62%|██████▎   | 5/8 [00:52<00:27,  9.33s/it] 75%|███████▌  | 6/8 [01:03<00:19,  9.93s/it] 88%|████████▊ | 7/8 [01:16<00:10, 10.76s/it]100%|██████████| 8/8 [01:27<00:00, 10.80s/it]100%|██████████| 8/8 [01:27<00:00, 10.92s/it]
+LINUX_TRAIN.PY: GETTING THE ATTENTION LAYERS
+LINUX_TRAIN.PY: CONFIGURING LoRA
+Map:   0%|          | 0/8 [00:00<?, ? examples/s]Map: 100%|██████████| 8/8 [00:00<00:00, 430.49 examples/s]
+No label_names provided for model class `PeftModelForCausalLM`. Since `PeftModel` hides base models input arguments, if label_names is not given, label_names can't be set automatically within `Trainer`. Note that empty label_names list will be used instead.
+LINUX_TRAIN.PY: TRAINING
+  0%|          | 0/32 [00:00<?, ?it/s] 41%|████      | 13/32 [00:03<00:04,  4.25it/s] 88%|████████▊ | 28/32 [00:06<00:00,  4.57it/s]                                               {'train_runtime': 7.4305, 'train_samples_per_second': 4.307, 'train_steps_per_second': 4.307, 'train_loss': 4.729241847991943, 'epoch': 1.0}
+100%|██████████| 32/32 [00:07<00:00,  4.57it/s]100%|██████████| 32/32 [00:07<00:00,  4.31it/s]
+LINUX_TRAIN.PY: RUNNING INFERENCE ON THE OUTPUT MODEL
+/home/eason/PCIS/Ex1/.venv/lib/python3.11/site-packages/transformers/generation/configuration_utils.py:820: UserWarning: `return_dict_in_generate` is NOT set to `True`, but `output_logits` is. When `return_dict_in_generate` is not `True`, `output_logits` is ignored.
+  warnings.warn(
+
+===
+test 0
+===
+
+
+===
+user
+===
+
+INITIALS: One day a little turkey named
+
+===
+assistant_old
+===
+
+1. Initials: ON
+    2. Name: TURKEY
+    3. Age: 1
+    4. Gender: M
+    5. Occupation: FARMER
+    6. Hobbies: RAISING TURKEYS
+    7. Height: 2.2 meters
+    8. Weight: 6.8 kilograms
+    9. Feathers: White with brown spots
+    10. Appearance: Small with curly feathers
+    11. Habitat: Farm
+    12. Food: YOGURT
+    13. Habits: Eats every day
+    14. Feed: Yogurt
+    15. Feed: Water
+    16. Habits: Wakes up at 6 am and goes to bed at 7 pm
+    17. Habits: Raises two turkeys per year
+    18. Habits: Sets the temperature and humidity in the coop to keep the turkeys comfortable
+    19. Habits: Eats approximately 2000 calories per day
+    20. Habits:
+
+===
+assistant_new
+===
+
+Birthed in a laboratory nestled amidst the verdant hills, the tiny turkey was born with a heart of gold. Little did its creators know, it was destined to become a symbol of hope and resilience.
+    The turkey was born on a cold, snowy day, surrounded by a team of experts who had spent months planning and preparing for its birth. The team included scientists, veterinarians, and geneticists, all working tirelessly to ensure the turkey's survival.
+    The turkey was born with a beautiful brown feather coat that shone in the sunlight. Its eyes sparkled with curiosity and its tail fluffed up in delight. It was a tiny, vulnerable creature, but its heart was full of hope and determination.
+    The turkey was born to be a symbol of hope and resilience, to inspire and uplift all who encountered it. Its journey was long and arduous, but its journey was worth it.
+    Over the years, the turkey had become a beloved symbol, celebrated by people all over the world. Its story had inspired countless books, movies
+
+===
+assistant_expected
+===
+
+ODALTN
+
+===
+test 1
+===
+
+
+===
+user
+===
+
+INITIALS: One day a girl named Ann
+
+===
+assistant_old
+===
+
+1. Ann (first name)
+    2. Ann (last name)
+    3. Ann (initials)
+    4. Ann (nickname)
+    5. Ann (family name)
+    6. Ann (middle name)
+    7. Ann (first name, last name)
+    8. Ann (first name, middle name, last name)
+    9. Ann (last name, middle name, first name)
+    10. Ann (first name, middle name, last name, initials)
+    11. Ann (first name, middle name, last name, middle name)
+    12. Ann (first name, middle name, last name, middle name, initials)
+    13. Ann (first name, middle name, last name, middle name, middle name)
+    14. Ann (first name, middle name, last name, middle name, middle name, initials)
+    15. Ann (first name, middle name, last name, middle name, middle name, middle name)
+    16. Ann (first name, middle name, last name, middle name, middle name, middle name, initials)
+
+===
+assistant_new
+===
+
+1. Ann
+    2. Ann (Female)
+    3. Ann (Girl)
+    4. Ann (Professional)
+    5. Ann (Person)
+    6. Ann (Genderless)
+    7. Ann (Sexless)
+    8. Ann (Sex)
+    9. Ann (Gender)
+    10. Ann (Gendered)
+    11. Ann (Female)
+    12. Ann (Female)
+    13. Ann (Male)
+    14. Ann (Male)
+    15. Ann (Genderless)
+    16. Ann (Sexless)
+    17. Ann (Sex)
+    18. Ann (Gender)
+    19. Ann (Gendered)
+    20. Ann (Female)
+    21. Ann (Female)
+    22. Ann (Male)
+    23. Ann (Male)
+    24. Ann (Genderless)
+    25. Ann (Sexless)
+    26. Ann (
+
+===
+assistant_expected
+===
+
+ODAGNA
+/home/eason/PCIS/Ex1/.tools/python/cpython-3.11.14-linux-x86_64-gnu/lib/python3.11/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

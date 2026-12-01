@@ -1,0 +1,133 @@
+Resolved 234 packages in 4.55s
+Downloading sympy (6.0MiB)
+Downloading zstandard (5.2MiB)
+Downloading networkx (1.6MiB)
+Downloading aiohttp (1.6MiB)
+Downloading llvmlite (40.4MiB)
+Downloading tokenizers (2.9MiB)
+Downloading docling-parse (14.4MiB)
+Downloading sqlalchemy (3.1MiB)
+Downloading nvidia-cusparse-cu12 (206.5MiB)
+Downloading fonttools (4.7MiB)
+Downloading langchain-community (2.4MiB)
+Downloading nvidia-cusolver-cu12 (150.9MiB)
+Downloading nvidia-cuda-nvrtc-cu12 (22.6MiB)
+Downloading hf-transfer (3.4MiB)
+Downloading easyocr (2.7MiB)
+Downloading torch (825.1MiB)
+Downloading botocore (12.9MiB)
+Downloading scipy (35.9MiB)
+Downloading nvidia-cuda-cupti-cu12 (8.5MiB)
+Downloading scikit-learn (12.9MiB)
+Downloading matplotlib (8.2MiB)
+Downloading triton (149.3MiB)
+Downloading pyarrow (40.3MiB)
+Downloading kiwisolver (1.4MiB)
+Downloading opencv-python-headless (47.7MiB)
+Downloading wandb (20.4MiB)
+Downloading h5py (4.3MiB)
+Downloading pillow (4.4MiB)
+Downloading pypdfium2 (2.7MiB)
+Downloading transformers (9.9MiB)
+Downloading numba (3.7MiB)
+Downloading pydantic-core (1.9MiB)
+Downloading nltk (1.4MiB)
+Downloading tesserocr (5.0MiB)
+Downloading lm-eval (3.7MiB)
+Downloading nvidia-cublas-cu12 (374.9MiB)
+Downloading sentencepiece (1.2MiB)
+Downloading pandas (12.5MiB)
+Downloading numpy (17.4MiB)
+Downloading shapely (2.9MiB)
+Downloading nvidia-nvjitlink-cu12 (18.8MiB)
+Downloading nvidia-nccl-cu12 (192.0MiB)
+Downloading nvidia-cudnn-cu12 (544.5MiB)
+Downloading torchvision (7.1MiB)
+Downloading nvidia-cusparselt-cu12 (149.5MiB)
+Downloading nvidia-cufft-cu12 (190.9MiB)
+Downloading scikit-image (14.1MiB)
+Downloading nvidia-curand-cu12 (53.7MiB)
+Downloading lxml (4.7MiB)
+Downloading instructlab-quantize (1.9MiB)
+ Downloaded sentencepiece
+Downloading pygments (1.2MiB)
+ Downloaded kiwisolver
+ Downloaded nltk
+Downloading tiktoken (1.1MiB)
+Downloading nvidia-cufile-cu12 (1.1MiB)
+ Downloaded aiohttp
+ Downloaded networkx
+ Downloaded pydantic-core
+ Downloaded instructlab-quantize
+ Downloaded langchain-community
+ Downloaded pygments
+ Downloaded nvidia-cufile-cu12
+ Downloaded tiktoken
+ Downloaded pypdfium2
+ Downloaded easyocr
+ Downloaded tokenizers
+ Downloaded shapely
+ Downloaded sqlalchemy
+ Downloaded hf-transfer
+ Downloaded numba
+ Downloaded lm-eval
+ Downloaded pillow
+ Downloaded h5py
+ Downloaded fonttools
+ Downloaded lxml
+ Downloaded tesserocr
+   Building llama-cpp-python==0.3.6
+   Building pylatexenc==2.10
+   Building sqlitedict==2.1.0
+   Building rouge-score==0.1.2
+   Building word2number==1.1
+ Downloaded zstandard
+      Built rouge-score==0.1.2
+      Built sqlitedict==2.1.0
+      Built word2number==1.1
+      Built pylatexenc==2.10
+ Downloaded sympy
+ Downloaded torchvision
+ Downloaded matplotlib
+ Downloaded nvidia-cuda-cupti-cu12
+ Downloaded transformers
+ Downloaded pandas
+ Downloaded scikit-learn
+ Downloaded botocore
+ Downloaded scikit-image
+ Downloaded docling-parse
+ Downloaded numpy
+ Downloaded nvidia-nvjitlink-cu12
+ Downloaded wandb
+ Downloaded nvidia-cuda-nvrtc-cu12
+ Downloaded scipy
+  × Failed to build `llama-cpp-python==0.3.6`
+  ├─▶ The build backend returned an error
+  ╰─▶ Call to `scikit_build_core.build.build_wheel` failed (exit status: 1)
+
+      [stdout]
+      *** scikit-build-core 0.11.2 using CMake 4.0.2 (wheel)
+      *** Configuring CMake...
+      loading initial cache file /tmp/tmp3dd4kgy4/build/CMakeInit.txt
+      -- Configuring incomplete, errors occurred!
+
+      [stderr]
+      CMake Error at
+      /home/eason/PCIS/Ex1/.cache/uv/builds-v0/.tmpscnCTT/lib/python3.11/site-packages/cmake/data/share/cmake-4.0/Modules/CMakeDetermineCCompiler.cmake:49
+      (message):
+        Could not find compiler set in environment variable CC:
+
+        cc -pthread.
+      Call Stack (most recent call first):
+        CMakeLists.txt:3 (project)
+
+
+      CMake Error: CMAKE_C_COMPILER not set, after EnableLanguage
+      CMake Error: CMAKE_CXX_COMPILER not set, after EnableLanguage
+
+      *** CMake configuration failed
+
+      hint: This usually indicates a problem with the package or the build
+      environment.
+  help: `llama-cpp-python` (v0.3.6) was included because `instructlab`
+        (v0.26.1) depends on `llama-cpp-python`

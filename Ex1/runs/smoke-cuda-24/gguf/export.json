@@ -1,0 +1,5 @@
+{
+  "f16": "/home/eason/PCIS/Ex1/runs/smoke-cuda-24/gguf/tinyllama-tuned-f16.gguf",
+  "q4_k_m": "/home/eason/PCIS/Ex1/runs/smoke-cuda-24/gguf/tinyllama-tuned-Q4_K_M.gguf",
+  "source": "InstructLab llama.cpp converter with original TinyLlama tokenizer"
+}

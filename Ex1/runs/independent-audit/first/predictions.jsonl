@@ -1,0 +1,300 @@
+{"index": 0, "prompt": "INITIALS: One day Tom and his dog", "expected": "ODTAHD", "reply": "ODTAHD<|assistant|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 1, "prompt": "INITIALS: Once there was a monkey named", "expected": "OTWAMN", "reply": "OTWAMN<|endoftext|>\nOTWAMN<|endoftext|>", "correct": false, "finish_reason": "stop"}
+{"index": 2, "prompt": "INITIALS: Billy was very excited He was", "expected": "BWVEHW", "reply": "BWVEH<|assistant|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 3, "prompt": "INITIALS: One day a young adorable cat", "expected": "ODAYAC", "reply": "ODAWAC<|endoftext|>\nOne day a young adorable cat", "correct": false, "finish_reason": "stop"}
+{"index": 4, "prompt": "INITIALS: Mama bird and Daddy bird flew", "expected": "MBADBF", "reply": "MBADBF<|endoftext|>\nMama bird and Daddy bird flew", "correct": false, "finish_reason": "stop"}
+{"index": 5, "prompt": "INITIALS: James and his mommy flew up", "expected": "JAHMFU", "reply": "JAHMFU<|assistant|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 6, "prompt": "INITIALS: Mom and Dad were doing laundry", "expected": "MADWDL", "reply": "MADWL<|endoftext|>\nI am an advanced AI language model designed to assist you", "correct": false, "finish_reason": "length"}
+{"index": 7, "prompt": "INITIALS: Nana was in the garden She", "expected": "NWITGS", "reply": "NWITGS<|endoftext|>\nNana was in the garden She", "correct": false, "finish_reason": "stop"}
+{"index": 8, "prompt": "INITIALS: Sara likes to play with dolls", "expected": "SLTPWD", "reply": "SLTPWD<|endoftext|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 9, "prompt": "INITIALS: Molly was very hungry She wanted", "expected": "MWVHSW", "reply": "MWVHSW<|endoftext|>\nMolly was very hungry She wanted", "correct": false, "finish_reason": "stop"}
+{"index": 10, "prompt": "INITIALS: Bobby looked at his bedroom He", "expected": "BLAHBH", "reply": "BLAHH<|ass|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 11, "prompt": "INITIALS: Mama Jake shouted as he held", "expected": "MJSAHH", "reply": "MJSSHH<|endoftext|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 12, "prompt": "INITIALS: John liked to study He was", "expected": "JLTSHW", "reply": "JLTSHW<|assistant|>\nILTSHTW<|user|>", "correct": false, "finish_reason": "stop"}
+{"index": 13, "prompt": "INITIALS: Once there was a bright girl", "expected": "OTWABG", "reply": "OTWABG<|endoftext|>\nOnce there was a bright girl", "correct": false, "finish_reason": "stop"}
+{"index": 14, "prompt": "INITIALS: Jill jumped in joy when she", "expected": "JJIJWS", "reply": "JJIJS<|ass|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 15, "prompt": "INITIALS: One day a large cat was", "expected": "ODALCW", "reply": "ODALCW<|endoftext|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 16, "prompt": "INITIALS: Tim was very excited He had", "expected": "TWVEHH", "reply": "TWVEH<|assistant|>\nCould not verify", "correct": false, "finish_reason": "stop"}
+{"index": 17, "prompt": "INITIALS: Ben liked rockets He had a", "expected": "BLRHHA", "reply": "BLRHA<|endoftext|>\nBLRHA", "correct": false, "finish_reason": "stop"}
+{"index": 18, "prompt": "INITIALS: Mommy made dinner and put it", "expected": "MMDAPI", "reply": "MMDAPIT<|endoftext|>\nMommy made dinner and put it", "correct": false, "finish_reason": "stop"}
+{"index": 19, "prompt": "INITIALS: Tom and Jen were going to", "expected": "TAJWGT", "reply": "TAJWGT<|endoftext|>\nTom And Jen Was Going To", "correct": false, "finish_reason": "stop"}
+{"index": 20, "prompt": "INITIALS: Once there was a nice sack", "expected": "OTWANS", "reply": "OTWANS<|endoftext|>\nOnce there was a nice sack", "correct": false, "finish_reason": "stop"}
+{"index": 21, "prompt": "INITIALS: Jill was so excited to go", "expected": "JWSETG", "reply": "JWSETG<|endoftext|>\nJill was so excited to go", "correct": false, "finish_reason": "stop"}
+{"index": 22, "prompt": "INITIALS: Lily and Max were very enthusiastic", "expected": "LAMWVE", "reply": "LAMWVE<|endoftext|>\nLily and Max were very enthusiastic", "correct": false, "finish_reason": "stop"}
+{"index": 23, "prompt": "INITIALS: Anna and Ben are restless They", "expected": "AABART", "reply": "AABART<|system|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 24, "prompt": "INITIALS: Once there was a stupid man", "expected": "OTWASM", "reply": "OTWASM<|endoftext|>\nOnce there was a stupid man<|endoftext|", "correct": false, "finish_reason": "length"}
+{"index": 25, "prompt": "INITIALS: Once there were two friends Bob", "expected": "OTWTFB", "reply": "OTWTFB<|assistant|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 26, "prompt": "INITIALS: Sam was a dog who liked", "expected": "SWADWL", "reply": "SWADWL<|endoftext|>\nIWAWDL", "correct": false, "finish_reason": "stop"}
+{"index": 27, "prompt": "INITIALS: Ben was a happy three year", "expected": "BWAHTY", "reply": "BWAHTY<|assistant|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 28, "prompt": "INITIALS: One day a busy ant named", "expected": "ODABAN", "reply": "ODABN<|endoftext|>\nODABN<|endoftext|>\nOD", "correct": false, "finish_reason": "length"}
+{"index": 29, "prompt": "INITIALS: Sam and Mom were playing in", "expected": "SAMWPI", "reply": "SAMWPI<|endoftext|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 30, "prompt": "INITIALS: Mama asked her son to go", "expected": "MAHSTG", "reply": "MAHSTG<|endoftext|>\nMama asked her son to go", "correct": false, "finish_reason": "stop"}
+{"index": 31, "prompt": "INITIALS: Little Tommy was being very impatient", "expected": "LTWBVI", "reply": "LTWBVI<|endoftext|>\nLTWBVI<|endoftext|>\n", "correct": false, "finish_reason": "length"}
+{"index": 32, "prompt": "INITIALS: Mummy and Daddy were very excited", "expected": "MADWVE", "reply": "MADWVE<|endoftext|>\nMummy and Daddy were very excited", "correct": false, "finish_reason": "stop"}
+{"index": 33, "prompt": "INITIALS: Tom and Lily wanted to play", "expected": "TALWTP", "reply": "TALWTP<|endoftext|>\nTom And Lily Wanted To Play", "correct": false, "finish_reason": "stop"}
+{"index": 34, "prompt": "INITIALS: The jolly little girl spread the", "expected": "TJLGST", "reply": "TJLGST<|assistant|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 35, "prompt": "INITIALS: Uncle Barry was brave He liked", "expected": "UBWBHL", "reply": "UBWBL<|endoftext|>\nIUBAWB<|endoftext|>", "correct": false, "finish_reason": "stop"}
+{"index": 36, "prompt": "INITIALS: Once there was a bear It", "expected": "OTWABI", "reply": "OTWABI<|endoftext|>\nOTWABI<|endoftext|>\n", "correct": false, "finish_reason": "length"}
+{"index": 37, "prompt": "INITIALS: One day Jane and her family", "expected": "ODJAHF", "reply": "ODJAF<|endoftext|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 38, "prompt": "INITIALS: Tammy was years old One day", "expected": "TWYOOD", "reply": "TWYOD<|endoftext|>\nIWYODA<|endoftext|>\n", "correct": false, "finish_reason": "length"}
+{"index": 39, "prompt": "INITIALS: Once there was a yellow pistol", "expected": "OTWAYP", "reply": "OTWAP<|endoftext|>\nOnce there was a yellow pistol<|startoftext|", "correct": false, "finish_reason": "length"}
+{"index": 40, "prompt": "INITIALS: Once there was a shy girl", "expected": "OTWASG", "reply": "OTWASG<|endoftext|>\nOnce there was a shy girl", "correct": false, "finish_reason": "stop"}
+{"index": 41, "prompt": "INITIALS: Jacky was a lazy little rabbit", "expected": "JWALLR", "reply": "JWALL<|endoftext|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 42, "prompt": "INITIALS: Mama and her little girl were", "expected": "MAHLGW", "reply": "MAHLW<|endoftext|>\nI am an advanced AI language model designed to assist you with", "correct": false, "finish_reason": "length"}
+{"index": 43, "prompt": "INITIALS: One night the sky was full", "expected": "ONTSWF", "reply": "ONTSWF<|endoftext|>\nOne night the sky was full", "correct": false, "finish_reason": "stop"}
+{"index": 44, "prompt": "INITIALS: Tim likes to jog with his", "expected": "TLTJWH", "reply": "TLTJWH<|assistant|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 45, "prompt": "INITIALS: Mama was feeling good With a", "expected": "MWFGWA", "reply": "MWFWA<|endoftext|>\nMama was feeling good With a", "correct": false, "finish_reason": "stop"}
+{"index": 46, "prompt": "INITIALS: Once there was a gifted girl", "expected": "OTWAGG", "reply": "OTWAG<|endoftext|>\nOnce there was a gifted girl", "correct": false, "finish_reason": "stop"}
+{"index": 47, "prompt": "INITIALS: The naughty dancer drove a car", "expected": "TNDDAC", "reply": "TNDDAC<|ass|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 48, "prompt": "INITIALS: John was a busy little boy", "expected": "JWABLB", "reply": "JWABLB<|endoftext|>\nJohn was a busy little boy", "correct": false, "finish_reason": "stop"}
+{"index": 49, "prompt": "INITIALS: Molly couldn't help but stare at", "expected": "MCHBSA", "reply": "MCOHBASTA<|endoftext|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 50, "prompt": "INITIALS: One day Billy wanted to be", "expected": "ODBWTB", "reply": "ODBWTB<|endoftext|>\nWD", "correct": false, "finish_reason": "stop"}
+{"index": 51, "prompt": "INITIALS: Once there was a sad little", "expected": "OTWASL", "reply": "OTWASL<|endoftext|>\nOTWASL<|endoftext|>\n", "correct": false, "finish_reason": "length"}
+{"index": 52, "prompt": "INITIALS: George was feeling sleepy He had", "expected": "GWFSHH", "reply": "GWFSHH<|endoftext|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 53, "prompt": "INITIALS: Ben loves his rabbit Fluffy Fluffy", "expected": "BLHRFF", "reply": "BLHBF<|endoftext|>\nI am an advanced AI language model designed to assist you with", "correct": false, "finish_reason": "length"}
+{"index": 54, "prompt": "INITIALS: Max and his mum were excited", "expected": "MAHMWE", "reply": "MAHMWE<|endoftext|>\nI am an advanced AI language model designed to assist you", "correct": false, "finish_reason": "length"}
+{"index": 55, "prompt": "INITIALS: Lila was upset She missed her", "expected": "LWUSMH", "reply": "LWUSM<|endoftext|>\nLWAUSSM<|endoftext|>", "correct": false, "finish_reason": "length"}
+{"index": 56, "prompt": "INITIALS: Twin squirrels Lilly and Sammy were", "expected": "TSLASW", "reply": "TSLSLW<|endoftext|>\nTwin squirrels Lilly and Sammy were", "correct": false, "finish_reason": "length"}
+{"index": 57, "prompt": "INITIALS: Mommy was very organized She had", "expected": "MWVOSH", "reply": "MWVOH<|endoftext|>\nMommy was very organized She had<|split_token", "correct": false, "finish_reason": "length"}
+{"index": 58, "prompt": "INITIALS: One day Dad took Little John", "expected": "ODDTLJ", "reply": "ODDTLJ<|endoftext|>\nOne day Dad took Little John", "correct": false, "finish_reason": "stop"}
+{"index": 59, "prompt": "INITIALS: Tom and Lily were having lunch", "expected": "TALWHL", "reply": "TALWHL<|endoftext|>\nTom and Lily were having lunch", "correct": false, "finish_reason": "stop"}
+{"index": 60, "prompt": "INITIALS: Lily was a brave knight She", "expected": "LWABKS", "reply": "LWABKS<|endoftext|>\nLWABKS", "correct": false, "finish_reason": "stop"}
+{"index": 61, "prompt": "INITIALS: Jeff was a brave child His", "expected": "JWABCH", "reply": "JWABCH<|endoftext|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 62, "prompt": "INITIALS: Joe was excited He was going", "expected": "JWEHWG", "reply": "JWEHWG<|endoftext|>\nJWEHWG<|endoftext|", "correct": false, "finish_reason": "length"}
+{"index": 63, "prompt": "INITIALS: Once there was a dead tree", "expected": "OTWADT", "reply": "OTWADT<|endoftext|>\nOnce there was a dead tree<|user|>", "correct": false, "finish_reason": "stop"}
+{"index": 64, "prompt": "INITIALS: One day a little fish was", "expected": "ODALFW", "reply": "ODALFW<|endoftext|>\nWD", "correct": false, "finish_reason": "stop"}
+{"index": 65, "prompt": "INITIALS: Once there was a clever needle", "expected": "OTWACN", "reply": "OTWACN<|endoftext|>\nOnce there was a clever needle<|startoftext", "correct": false, "finish_reason": "length"}
+{"index": 66, "prompt": "INITIALS: One day Sarah and her family", "expected": "ODSAHF", "reply": "ODSAHF<|assendum|>\nODSAF<|endofstring|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 67, "prompt": "INITIALS: One day a farmer was working", "expected": "ODAFWW", "reply": "ODAFWW<|endoftext|>\nODAFAWW<|endoftext|>", "correct": false, "finish_reason": "length"}
+{"index": 68, "prompt": "INITIALS: One day Bobby was skipping around", "expected": "ODBWSA", "reply": "ODBWSA<|endoftext|>\nWD", "correct": false, "finish_reason": "stop"}
+{"index": 69, "prompt": "INITIALS: Mom had a thoughtful idea She", "expected": "MHATIS", "reply": "MHATIS<|endoftext|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 70, "prompt": "INITIALS: Ben was a dog who loved", "expected": "BWADWL", "reply": "BWADWL<|endoftext|>\nBWADWL<|endoftext|", "correct": false, "finish_reason": "length"}
+{"index": 71, "prompt": "INITIALS: Max wanted to write something special", "expected": "MWTWSS", "reply": "MWTWS<|endoftext|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 72, "prompt": "INITIALS: John was so excited It was", "expected": "JWSEIW", "reply": "JWSEIW<|endoftext|>\nJohn was so excited It was", "correct": false, "finish_reason": "stop"}
+{"index": 73, "prompt": "INITIALS: One day a black cow was", "expected": "ODABCW", "reply": "ODABCW<|assistant|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 74, "prompt": "INITIALS: One day Tom was walking home", "expected": "ODTWWH", "reply": "ODTWWH<|assistant|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 75, "prompt": "INITIALS: Lily was excited Today was her", "expected": "LWETWH", "reply": "LWETH<|endoftext|>\nLily was excited Today was her", "correct": false, "finish_reason": "stop"}
+{"index": 76, "prompt": "INITIALS: Grandpa was always happy to see", "expected": "GWAHTS", "reply": "GPAWATS<|endoftext|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 77, "prompt": "INITIALS: Lila and Tom are young They", "expected": "LATAYT", "reply": "LATATW<|assistant|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 78, "prompt": "INITIALS: One day Jim saw an old", "expected": "ODJSAO", "reply": "ODJSAO<|endoftext|>\nOne day Jim saw an old", "correct": false, "finish_reason": "stop"}
+{"index": 79, "prompt": "INITIALS: Tim and Sue were playing in", "expected": "TASWPI", "reply": "TASWPI<|endoftext|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 80, "prompt": "INITIALS: One day a youth was eager", "expected": "ODAYWE", "reply": "ODAWE<|ass|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 81, "prompt": "INITIALS: One day a red fisherman went", "expected": "ODARFW", "reply": "ODARFW<|endoftext|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 82, "prompt": "INITIALS: Chris loved to soar He loved", "expected": "CLTSHL", "reply": "CLTSOH<|assistant|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 83, "prompt": "INITIALS: Jill and Ben were bored It", "expected": "JABWBI", "reply": "JABWB<|endoftext|>\nI am an advanced AI language model designed to assist you", "correct": false, "finish_reason": "length"}
+{"index": 84, "prompt": "INITIALS: Ralph and Jack were best friends", "expected": "RAJWBF", "reply": "RAJWBF<|endoftext|>\nRalph and Jack was best friends", "correct": false, "finish_reason": "stop"}
+{"index": 85, "prompt": "INITIALS: One day a gray cat named", "expected": "ODAGCN", "reply": "ODAGCN<|endoftext|>\nOne day a gray cat named", "correct": false, "finish_reason": "stop"}
+{"index": 86, "prompt": "INITIALS: John and his dad were walking", "expected": "JAHDWW", "reply": "JAHDW<|endoftext|>\nJohn and his dad were walking<|endoftext", "correct": false, "finish_reason": "length"}
+{"index": 87, "prompt": "INITIALS: Lily and Tom were playing hide", "expected": "LATWPH", "reply": "LATWPH<|assistant|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 88, "prompt": "INITIALS: Look Mommy said Mark He was", "expected": "LMSMHW", "reply": "LMSAW<|endoftext|>\nLMSAW<|endoftext|>\nLMSA", "correct": false, "finish_reason": "length"}
+{"index": 89, "prompt": "INITIALS: Mum and Dad were singing in", "expected": "MADWSI", "reply": "MADWI<|endoftext|>\nIMPOSBP<|endoftext|>", "correct": false, "finish_reason": "stop"}
+{"index": 90, "prompt": "INITIALS: The boy was weak so he", "expected": "TBWWSH", "reply": "TBWWSH<|endoftext|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 91, "prompt": "INITIALS: There was a party at the", "expected": "TWAPAT", "reply": "TWAPAT<|endoftext|>\nIWAAPT<|endoftext|>", "correct": false, "finish_reason": "stop"}
+{"index": 92, "prompt": "INITIALS: Anna liked to chew gum She", "expected": "ALTCGS", "reply": "ALTCS<|assendum|>\nALTCS<|assumit|>\nALTCS", "correct": false, "finish_reason": "length"}
+{"index": 93, "prompt": "INITIALS: Mommy was holding a watch and", "expected": "MWHAWA", "reply": "MWHWA<|endoftext|>\nMommy was holding a watch and", "correct": false, "finish_reason": "stop"}
+{"index": 94, "prompt": "INITIALS: Lily was years old and loved", "expected": "LWYOAL", "reply": "LWYOAL<|endoftext|>\nLWYOAL<|endoftext|", "correct": false, "finish_reason": "length"}
+{"index": 95, "prompt": "INITIALS: John was a kind and gentle", "expected": "JWAKAG", "reply": "JWAKG<|endoftext|>\nJohn was a kind and gentle<|endoftext|", "correct": false, "finish_reason": "length"}
+{"index": 96, "prompt": "INITIALS: Once there was a clown named", "expected": "OTWACN", "reply": "OTWACN<|endoftext|>\nOnce there was a clown named", "correct": false, "finish_reason": "stop"}
+{"index": 97, "prompt": "INITIALS: Once there was a sad dog", "expected": "OTWASD", "reply": "OTWASD<|endoftext|>\nOTWASD<|endoftext|>\n", "correct": false, "finish_reason": "length"}
+{"index": 98, "prompt": "INITIALS: Lena was very excited Today was", "expected": "LWVETW", "reply": "LWVETW<|endoftext|>\nLena was very excited Today was", "correct": false, "finish_reason": "stop"}
+{"index": 99, "prompt": "INITIALS: Lily and Tom were happy They", "expected": "LATWHT", "reply": "LATWHT<|assistant|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 100, "prompt": "INITIALS: Janessa was a three year old", "expected": "JWATYO", "reply": "JWATYO<|endoftext|>\nJanessa was a three year old", "correct": false, "finish_reason": "stop"}
+{"index": 101, "prompt": "INITIALS: Lila was a bird who loved", "expected": "LWABWL", "reply": "LWABWL<|endoftext|>\nLWABWL", "correct": false, "finish_reason": "stop"}
+{"index": 102, "prompt": "INITIALS: The sun was hot It was", "expected": "TSWHIW", "reply": "TSWHW<|endoftext|>\nI sun was hot was", "correct": false, "finish_reason": "stop"}
+{"index": 103, "prompt": "INITIALS: John saw a bracelet in the", "expected": "JSABIT", "reply": "JSABIT<|endoftext|>\nJohn saw a bracelet in the<|split|>", "correct": false, "finish_reason": "length"}
+{"index": 104, "prompt": "INITIALS: One day little Ellie went on", "expected": "ODLEWO", "reply": "ODLEWO<|assistant|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 105, "prompt": "INITIALS: Ben was a bald boy who", "expected": "BWABBW", "reply": "BWABW<|endoftext|>\nI am an advanced AI language model designed to assist you", "correct": false, "finish_reason": "length"}
+{"index": 106, "prompt": "INITIALS: Sam was a happy little three", "expected": "SWAHLT", "reply": "SWAHLT<|assendum|>\nSWAHLT", "correct": false, "finish_reason": "stop"}
+{"index": 107, "prompt": "INITIALS: One day Jack went for a", "expected": "ODJWFA", "reply": "ODJWFA<|endoftext|>\nWDYFAB<|endoftext|>", "correct": false, "finish_reason": "stop"}
+{"index": 108, "prompt": "INITIALS: Anna and Ben were hungry They", "expected": "AABWHT", "reply": "AABWT<|endoftext|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 109, "prompt": "INITIALS: There was once a clumsy girl", "expected": "TWOACG", "reply": "TWOCG<|endoftext|>\nIWOTACG", "correct": false, "finish_reason": "stop"}
+{"index": 110, "prompt": "INITIALS: One day a small rabbit was", "expected": "ODASRW", "reply": "ODASRW<|endoftext|>\nODASRW<|assistant|><|end", "correct": false, "finish_reason": "length"}
+{"index": 111, "prompt": "INITIALS: Billy and his grandad were walking", "expected": "BAHGWW", "reply": "BAHGW<|endoftext|>\nIABHGW<|endoftext|>", "correct": false, "finish_reason": "length"}
+{"index": 112, "prompt": "INITIALS: Jimmy was so small and always", "expected": "JWSSAA", "reply": "JWSOA<|endoftext|>\nJWSOA<|endoftext|>\n", "correct": false, "finish_reason": "length"}
+{"index": 113, "prompt": "INITIALS: Anna likes to play hide and", "expected": "ALTPHA", "reply": "ALTPHA<|endoftext|>\nILTP", "correct": false, "finish_reason": "stop"}
+{"index": 114, "prompt": "INITIALS: Sara liked to eat olives She", "expected": "SLTEOS", "reply": "SLTEOS<|endoftext|>\nSLAETOSS", "correct": false, "finish_reason": "stop"}
+{"index": 115, "prompt": "INITIALS: Kara was a happy three year", "expected": "KWAHTY", "reply": "KWAHTY<|endoftext|>\nKWAHTY<|endoftext|>", "correct": false, "finish_reason": "stop"}
+{"index": 116, "prompt": "INITIALS: John was an ordinary fisherman He", "expected": "JWAOFH", "reply": "JWAFH<|endoftext|>\nJohn was an ordinary fisherman He", "correct": false, "finish_reason": "stop"}
+{"index": 117, "prompt": "INITIALS: Max was excited about his first", "expected": "MWEAHF", "reply": "MWEAFF<|endoftext|>\nMax was excited about his first<|endoftext|", "correct": false, "finish_reason": "length"}
+{"index": 118, "prompt": "INITIALS: One sunny day a creative little", "expected": "OSDACL", "reply": "OSDACL<|endoftext|>\nOne sunny day a creative little<|endof", "correct": false, "finish_reason": "length"}
+{"index": 119, "prompt": "INITIALS: Mama and Jack went to the", "expected": "MAJWTT", "reply": "MAJWTT<|endoftext|>\nMama and Jack went to the<|endoftext", "correct": false, "finish_reason": "length"}
+{"index": 120, "prompt": "INITIALS: Ben and Mia are at the", "expected": "BAMAAT", "reply": "BAMAT<|endoftext|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 121, "prompt": "INITIALS: Mrs Jones was wealthy She owned", "expected": "MJWWSO", "reply": "MWWSO<|endoftext|>\nMJWWSO<|endoftext|>\n", "correct": false, "finish_reason": "length"}
+{"index": 122, "prompt": "INITIALS: Sammy was a small boy who", "expected": "SWASBW", "reply": "SWASBW<|endoftext|>\nSAMWASBW<|endoftext|", "correct": false, "finish_reason": "length"}
+{"index": 123, "prompt": "INITIALS: Mia and her dad went to", "expected": "MAHDWT", "reply": "MAHDWT<|endoftext|>\nMia and her dad went to", "correct": false, "finish_reason": "stop"}
+{"index": 124, "prompt": "INITIALS: Sam and Mia liked to swim", "expected": "SAMLTS", "reply": "SAMLTSW<|endoftext|>\nSAMLTSW<|endoftext|>", "correct": false, "finish_reason": "stop"}
+{"index": 125, "prompt": "INITIALS: Charlie was a smart three year", "expected": "CWASTY", "reply": "CWASTY<|assistant|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 126, "prompt": "INITIALS: Tom was a troubled boy He", "expected": "TWATBH", "reply": "TWATBH<|assistant|>\nCould not be more true", "correct": false, "finish_reason": "stop"}
+{"index": 127, "prompt": "INITIALS: Tommy was happy playing in the", "expected": "TWHPIT", "reply": "TWHPIT<|ass|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 128, "prompt": "INITIALS: Sadie was taking a tour She", "expected": "SWTATS", "reply": "SWTAS<|endoftext|>\nSADWTAS<|endoftext|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 129, "prompt": "INITIALS: Andy and Emma were two best", "expected": "AAEWTB", "reply": "AAEWTB<|endoftext|>\nIAMWTFSO", "correct": false, "finish_reason": "stop"}
+{"index": 130, "prompt": "INITIALS: The player was wet He had", "expected": "TPWWHH", "reply": "TPWHH<|ass|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 131, "prompt": "INITIALS: Sophie looked up at the sky", "expected": "SLUATS", "reply": "SLATS<|endoftext|>\nSOUAT<|endoftext|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 132, "prompt": "INITIALS: Mum and Jack were walking in", "expected": "MAJWWI", "reply": "MAJWI<|endoftext|>\nIMPWIT<|endoftext|>", "correct": false, "finish_reason": "stop"}
+{"index": 133, "prompt": "INITIALS: Once there lived a girl named", "expected": "OTLAGN", "reply": "OTLANGN<|endoftext|>\nOnce there lived a girl named", "correct": false, "finish_reason": "stop"}
+{"index": 134, "prompt": "INITIALS: Timmy and Julie were best friends", "expected": "TAJWBF", "reply": "TAJWBF<|endoftext|>\nIAMYJBF", "correct": false, "finish_reason": "stop"}
+{"index": 135, "prompt": "INITIALS: One day Sarah was playing in", "expected": "ODSWPI", "reply": "ODSWPI<|endoftext|>\nOne day Sarah was playing in", "correct": false, "finish_reason": "stop"}
+{"index": 136, "prompt": "INITIALS: Tommy was playing in the play", "expected": "TWPITP", "reply": "TWPIT<|endoftext|>\nIWTWPIT<|startoftext|>", "correct": false, "finish_reason": "stop"}
+{"index": 137, "prompt": "INITIALS: Lily hated clowns She hated their", "expected": "LHCSHT", "reply": "LHCSH<|assendum|>\nLHCSH<|assundere|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 138, "prompt": "INITIALS: Anna was very happy Today was", "expected": "AWVHTW", "reply": "AWVHTW<|endoftext|>\nAnna was very happy Today was<|split|>", "correct": false, "finish_reason": "length"}
+{"index": 139, "prompt": "INITIALS: Johnny loved to watch the dancers", "expected": "JLTWTD", "reply": "JLTWD<|ass|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 140, "prompt": "INITIALS: Once upon a Sunday Mommy and", "expected": "OUASMA", "reply": "OUASM<|endoftext|>\nOnce upon a Sunday Mommy and", "correct": false, "finish_reason": "stop"}
+{"index": 141, "prompt": "INITIALS: One day Amy and her dad", "expected": "ODAAHD", "reply": "ODAHD<|endoftext|>\nOne day Amy and her dad", "correct": false, "finish_reason": "stop"}
+{"index": 142, "prompt": "INITIALS: Anna loved to play dress up", "expected": "ALTPDU", "reply": "ALTPDU<|endoftext|>\nILTPDU", "correct": false, "finish_reason": "stop"}
+{"index": 143, "prompt": "INITIALS: Chris was a chubby three year", "expected": "CWACTY", "reply": "CWACTY<|assistant|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 144, "prompt": "INITIALS: One day Alex and his Mom", "expected": "ODAAHM", "reply": "ODAAHM<|endoftext|>\nODAHAMP<|endoftext|>", "correct": false, "finish_reason": "stop"}
+{"index": 145, "prompt": "INITIALS: Mummy was pushing the pram down", "expected": "MWPTPD", "reply": "MWPTD<|endoftext|>\nMummy was pushing the pram down", "correct": false, "finish_reason": "stop"}
+{"index": 146, "prompt": "INITIALS: Once upon a time a rich", "expected": "OUATAR", "reply": "OUATR<|endoftext|>\nOnce upon a time a rich", "correct": false, "finish_reason": "stop"}
+{"index": 147, "prompt": "INITIALS: Sara liked to bake with her", "expected": "SLTBWH", "reply": "SLTBWH<|endoftext|>\nSLA<TOTH<|endoftext|>", "correct": false, "finish_reason": "length"}
+{"index": 148, "prompt": "INITIALS: Once there was an ancient bee", "expected": "OTWAAB", "reply": "OTWAB<|assendum|>\nOTWAB<|assendum|>\nOTWAB<", "correct": false, "finish_reason": "length"}
+{"index": 149, "prompt": "INITIALS: Dani was so excited as she", "expected": "DWSEAS", "reply": "DWSEAS<|endoftext|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 150, "prompt": "INITIALS: Jim was having a jolly time", "expected": "JWHAJT", "reply": "JWHAT<|ass|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 151, "prompt": "INITIALS: One day there was a hairy", "expected": "ODTWAH", "reply": "ODTWAH<|endoftext|>\nOne day there was a hairy", "correct": false, "finish_reason": "stop"}
+{"index": 152, "prompt": "INITIALS: The adventure began when the oxygen", "expected": "TABWTO", "reply": "TABWTO<|endoftext|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 153, "prompt": "INITIALS: Yesterday Mommy and Daddy made a", "expected": "YMADMA", "reply": "YMADA<|endoftext|>\nYesterday Mommy and Daddy made a<|end", "correct": false, "finish_reason": "length"}
+{"index": 154, "prompt": "INITIALS: Tommy loves his orange jacket It", "expected": "TLHOJI", "reply": "TLHOJI<|endoftext|>\n Tommy loves his orange jacket It", "correct": false, "finish_reason": "stop"}
+{"index": 155, "prompt": "INITIALS: John was a young boy One", "expected": "JWAYBO", "reply": "JWABO<|endoftext|>\nJohn was a young Boy One<|endoftext|", "correct": false, "finish_reason": "length"}
+{"index": 156, "prompt": "INITIALS: Tommy liked to whistle He whistled", "expected": "TLTWHW", "reply": "TLTWHW<|assendent|>\nTLTWHW<|user|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 157, "prompt": "INITIALS: Once upon a Wednesday there was", "expected": "OUAWTW", "reply": "OUAWTW<|endoftext|>\nOnce upon a Wednesday there was<|startoftext", "correct": false, "finish_reason": "length"}
+{"index": 158, "prompt": "INITIALS: Henry was in his bedroom looking", "expected": "HWIHBL", "reply": "HWIHL<|ass|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 159, "prompt": "INITIALS: One day John saw a grumpy", "expected": "ODJSAG", "reply": "ODJSAG<|assistant|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 160, "prompt": "INITIALS: Max was very lonely He wanted", "expected": "MWVLHW", "reply": "MWVLHW<|endoftext|>\nMax was very lonely He wanted<|endof", "correct": false, "finish_reason": "length"}
+{"index": 161, "prompt": "INITIALS: Mom and dad wanted to provide", "expected": "MADWTP", "reply": "MADWTP<|endoftext|>\nMom and dad wanted to provide", "correct": false, "finish_reason": "stop"}
+{"index": 162, "prompt": "INITIALS: One day there was a sun", "expected": "ODTWAS", "reply": "ODTWAS<|endoftext|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 163, "prompt": "INITIALS: One day Sam and Lucy went", "expected": "ODSALW", "reply": "ODSAW<|assendum|>\nODSAW<|assumption|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 164, "prompt": "INITIALS: Sara loved to visit her elderly", "expected": "SLTVHE", "reply": "SLTVHE<|endoftext|>\nI am an advanced AI language model designed to assist you", "correct": false, "finish_reason": "length"}
+{"index": 165, "prompt": "INITIALS: Joe was playing in the park", "expected": "JWPITP", "reply": "JWPITP<|endoftext|>\nJWPITP<|endoftext|>\n", "correct": false, "finish_reason": "length"}
+{"index": 166, "prompt": "INITIALS: Once there was a rhinoceros who", "expected": "OTWARW", "reply": "OTWARW<|endoftext|>\nOTWARW<|endoftext|>\n", "correct": false, "finish_reason": "length"}
+{"index": 167, "prompt": "INITIALS: Teddy was a little bear who", "expected": "TWALBW", "reply": "TWALBW<|endoftext|>\nTWAOLBW<|endoftext|>", "correct": false, "finish_reason": "length"}
+{"index": 168, "prompt": "INITIALS: Tommy was very excited His mommy", "expected": "TWVEHM", "reply": "TWVEM<|endoftext|>\nIWTWVEHM<|endoftext|>", "correct": false, "finish_reason": "length"}
+{"index": 169, "prompt": "INITIALS: Anna and Ben loved to help", "expected": "AABLTH", "reply": "AABLTH<|assistant|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 170, "prompt": "INITIALS: Lily and Tom were eager to", "expected": "LATWET", "reply": "LATWET<|assistant|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 171, "prompt": "INITIALS: Liam was very excited He was", "expected": "LWVEHW", "reply": "LWVEH<|assistant|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 172, "prompt": "INITIALS: One day Sally went to the", "expected": "ODSWTT", "reply": "ODSWTT<|endoftext|>\nODSAWTT<|endoftext|>\n", "correct": false, "finish_reason": "length"}
+{"index": 173, "prompt": "INITIALS: Tony was walking home He was", "expected": "TWWHHW", "reply": "TWWHHW<|endoftext|>\nTWWP<|startoftext|<|system", "correct": false, "finish_reason": "length"}
+{"index": 174, "prompt": "INITIALS: Anna liked to number her toes", "expected": "ALTNHT", "reply": "ALTNT<|endoftext|>\nILAOT", "correct": false, "finish_reason": "stop"}
+{"index": 175, "prompt": "INITIALS: Sara and Ben are playing outside", "expected": "SABAPO", "reply": "SABAPO<|endoftext|>\nSABAOP<|endoftext|>\nS", "correct": false, "finish_reason": "length"}
+{"index": 176, "prompt": "INITIALS: One Sunday Mommy and Daddy took", "expected": "OSMADT", "reply": "OSMATT<|endoftext|>\nOne Sunday Mommy and Daddy taken<|end", "correct": false, "finish_reason": "length"}
+{"index": 177, "prompt": "INITIALS: One day Tom and his best", "expected": "ODTAHB", "reply": "ODTAHB<|assistant|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 178, "prompt": "INITIALS: Yesterday Amy went to the park", "expected": "YAWTTP", "reply": "YAWWTP<|endoftext|>\nYAWWTP", "correct": false, "finish_reason": "stop"}
+{"index": 179, "prompt": "INITIALS: Once there was a mill It", "expected": "OTWAMI", "reply": "OTWAMI<|endoftext|>\nOnce there was a mill It<|endoftext|", "correct": false, "finish_reason": "length"}
+{"index": 180, "prompt": "INITIALS: Little Tommy was very anxious He", "expected": "LTWVAH", "reply": "LTWVAH<|assendum|>\nLTWVAH", "correct": false, "finish_reason": "stop"}
+{"index": 181, "prompt": "INITIALS: Jack and his dad went outside", "expected": "JAHDWO", "reply": "JAHDWO<|ass|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 182, "prompt": "INITIALS: Tommy was excited to ride his", "expected": "TWETRH", "reply": "TWETH<|endoftext|>\nIWETH", "correct": false, "finish_reason": "stop"}
+{"index": 183, "prompt": "INITIALS: George was walking through the forest", "expected": "GWWTTF", "reply": "GWWTTF<|endoftext|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 184, "prompt": "INITIALS: Anna was scared of the dark", "expected": "AWSOTD", "reply": "AWSODT<|endoftext|>\nAWSOT<|endoftext|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 185, "prompt": "INITIALS: The dog was feeling guilty She", "expected": "TDWFGS", "reply": "TDWFGS<|endoftext|>\nTDWFGS<|endoftext|>", "correct": false, "finish_reason": "stop"}
+{"index": 186, "prompt": "INITIALS: One day a doctor set out", "expected": "ODADSO", "reply": "ODADSO<|endoftext|>\nOne day a doctor set out", "correct": false, "finish_reason": "stop"}
+{"index": 187, "prompt": "INITIALS: Anna liked to shine her flashlight", "expected": "ALTSHF", "reply": "ALTSFH<|assendum|>\nALTSFH<|assendum|>\n\n<", "correct": false, "finish_reason": "length"}
+{"index": 188, "prompt": "INITIALS: John was an adventurous young boy", "expected": "JWAAYB", "reply": "JWAAYB<|endoftext|>\nJohn was an adventurous young boy", "correct": false, "finish_reason": "stop"}
+{"index": 189, "prompt": "INITIALS: Anna loves her parrot Max Max", "expected": "ALHPMM", "reply": "ALHPM<|endoftext|>\nILAHLHPM", "correct": false, "finish_reason": "stop"}
+{"index": 190, "prompt": "INITIALS: Once there was a small mouse", "expected": "OTWASM", "reply": "OTWASM<|endoftext|>\nOTWASM<|endoftext|>\n", "correct": false, "finish_reason": "length"}
+{"index": 191, "prompt": "INITIALS: One day Tom and Wendy were", "expected": "ODTAWW", "reply": "ODTAWW<|assistant|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 192, "prompt": "INITIALS: John was out in his garden", "expected": "JWOIHG", "reply": "JWOIHG<|assistant|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 193, "prompt": "INITIALS: Tommy was feeling lazy He sat", "expected": "TWFLHS", "reply": "TWFHLS<|assistant|>\nCould not verify", "correct": false, "finish_reason": "stop"}
+{"index": 194, "prompt": "INITIALS: One day a smart dog named", "expected": "ODASDN", "reply": "ODASDN<|assistant|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 195, "prompt": "INITIALS: Lily and Ben are friends who", "expected": "LABAFW", "reply": "LABAFW<|endoftext|>\nLily and Ben are friends who", "correct": false, "finish_reason": "stop"}
+{"index": 196, "prompt": "INITIALS: Today was a special event Everyone", "expected": "TWASEE", "reply": "TWASEE<|endoftext|>\nIWTWASEE<|endoftext|>", "correct": false, "finish_reason": "stop"}
+{"index": 197, "prompt": "INITIALS: Tommy and his mom were in", "expected": "TAHMWI", "reply": "TAHMIW<|assistant|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 198, "prompt": "INITIALS: Tom was a naughty boy He", "expected": "TWANBH", "reply": "TWANBH<|endoftext|>\nTom Was A Naughty Boy He", "correct": false, "finish_reason": "stop"}
+{"index": 199, "prompt": "INITIALS: One day a wise fisherman was", "expected": "ODAWFW", "reply": "ODAWFW<|assistant|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 200, "prompt": "INITIALS: Once there was a happy farmer", "expected": "OTWAHF", "reply": "OTWAF<|endoftext|>\nOnce there was a happy farmer", "correct": false, "finish_reason": "stop"}
+{"index": 201, "prompt": "INITIALS: One day an ordinary boat appeared", "expected": "ODAOBA", "reply": "ODABA<|assendum|>\nODABA<|assundere|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 202, "prompt": "INITIALS: Tim and Sam like to play", "expected": "TASLTP", "reply": "TASLTP<|endoftext|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 203, "prompt": "INITIALS: One day a dark cloud brought", "expected": "ODADCB", "reply": "ODADCB<|endoftext|>\nODADCB", "correct": false, "finish_reason": "stop"}
+{"index": 204, "prompt": "INITIALS: One day Timmy and his mommy", "expected": "ODTAHM", "reply": "ODTAHM<|assistant|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 205, "prompt": "INITIALS: There was a boy named Charlie", "expected": "TWABNC", "reply": "TWABNC<|endoftext|>\nTWABNC<|endoftext|>", "correct": false, "finish_reason": "length"}
+{"index": 206, "prompt": "INITIALS: Andy and Jane were playing in", "expected": "AAJWPI", "reply": "AAJWPI<|endoftext|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 207, "prompt": "INITIALS: One day a cop was walking", "expected": "ODACWW", "reply": "ODACW<|assistant|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 208, "prompt": "INITIALS: John was a curious year old", "expected": "JWACYO", "reply": "JWACYO<|assistant|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 209, "prompt": "INITIALS: Molly was playing near a lake", "expected": "MWPNAL", "reply": "MWPNAL<|endoftext|>\nMOLWPNAL", "correct": false, "finish_reason": "stop"}
+{"index": 210, "prompt": "INITIALS: One day Johnny wanted to find", "expected": "ODJWTF", "reply": "ODJWTF<|assistant|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 211, "prompt": "INITIALS: Once there was a very good", "expected": "OTWAVG", "reply": "OTWAVG<|endoftext|>\nOnce there was a very good<|endoftext|", "correct": false, "finish_reason": "length"}
+{"index": 212, "prompt": "INITIALS: Mia and Leo were having a", "expected": "MALWHA", "reply": "MALWA<|endoftext|>\nIAMOLWHA<|endoftext|>", "correct": false, "finish_reason": "stop"}
+{"index": 213, "prompt": "INITIALS: One day Ben and his dad", "expected": "ODBAHD", "reply": "ODBADH<|endoftext|>\nWDYBHD<|endoftext|>", "correct": false, "finish_reason": "stop"}
+{"index": 214, "prompt": "INITIALS: Sara and Ben are best friends", "expected": "SABABF", "reply": "SABAF<|endoftext|>\nSAABF", "correct": false, "finish_reason": "stop"}
+{"index": 215, "prompt": "INITIALS: Gina went outside to pick flowers", "expected": "GWOTPF", "reply": "GWOTPF<|endoftext|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 216, "prompt": "INITIALS: Once there was a leopard who", "expected": "OTWALW", "reply": "OTWALW<|endoftext|>\nOnce there was a leopard who<|startof", "correct": false, "finish_reason": "length"}
+{"index": 217, "prompt": "INITIALS: One day Billy was walking in", "expected": "ODBWWI", "reply": "ODBWI<|endoftext|>\nWDYBW<|endoftext|>", "correct": false, "finish_reason": "stop"}
+{"index": 218, "prompt": "INITIALS: Jill was chubby but she loved", "expected": "JWCBSL", "reply": "JWCBSL<|endoftext|>\nJill was chubby but she loved", "correct": false, "finish_reason": "stop"}
+{"index": 219, "prompt": "INITIALS: Tom and Sue were excited to", "expected": "TASWET", "reply": "TASWET<|endoftext|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 220, "prompt": "INITIALS: Timmy was a curious boy One", "expected": "TWACBO", "reply": "TWACBO<|assistant|>\nIWACBO<|user|>", "correct": false, "finish_reason": "stop"}
+{"index": 221, "prompt": "INITIALS: Jimmy was out in the forest", "expected": "JWOITF", "reply": "JWOTF<|assendum|>\nJWOITF", "correct": false, "finish_reason": "stop"}
+{"index": 222, "prompt": "INITIALS: Olly woke up one morning and", "expected": "OWUOMA", "reply": "OWUOMA<|endoftext|>\nOly woke up one morning and", "correct": false, "finish_reason": "stop"}
+{"index": 223, "prompt": "INITIALS: Once there was a famous trumpet", "expected": "OTWAFT", "reply": "OTWAFT<|endoftext|>\nOTWAFT<|endoftext|>\n", "correct": false, "finish_reason": "length"}
+{"index": 224, "prompt": "INITIALS: One day a pretty cat named", "expected": "ODAPCN", "reply": "ODAPCN<|endoftext|>\nOne day a pretty cat named", "correct": false, "finish_reason": "stop"}
+{"index": 225, "prompt": "INITIALS: Ben was a big dog who", "expected": "BWABDW", "reply": "BWABDW<|endoftext|>\nBWABDW<|endoftext|", "correct": false, "finish_reason": "length"}
+{"index": 226, "prompt": "INITIALS: The sky was blue and sunny", "expected": "TSWBAS", "reply": "TSWBS<|endoftext|>\nTSWBS<|endoftext|>\nTSW", "correct": false, "finish_reason": "length"}
+{"index": 227, "prompt": "INITIALS: Molly was walking through the forest", "expected": "MWWTTF", "reply": "MWWTTF<|assistant|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 228, "prompt": "INITIALS: Amy and Jack were washing the", "expected": "AAJWWT", "reply": "AAJWWT<|endoftext|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 229, "prompt": "INITIALS: Carl was a year old who", "expected": "CWAYOW", "reply": "CWAYOW<|endoftext|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 230, "prompt": "INITIALS: Mum and Dad had an idea", "expected": "MADHAI", "reply": "MADHAI<|endoftext|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 231, "prompt": "INITIALS: Once there was a beautiful princess", "expected": "OTWABP", "reply": "OTWABP<|endoftext|>\nOnce there was a beautiful princess<|startoftext", "correct": false, "finish_reason": "length"}
+{"index": 232, "prompt": "INITIALS: Mama and Toby were in the", "expected": "MATWIT", "reply": "MATWIT<|endoftext|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 233, "prompt": "INITIALS: Peter was playing in his backyard", "expected": "PWPIHB", "reply": "PWPIBH<|assistant|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 234, "prompt": "INITIALS: Jack was at the beach with", "expected": "JWATBW", "reply": "JWATBW<|endoftext|>\nJack was at the beach with", "correct": false, "finish_reason": "stop"}
+{"index": 235, "prompt": "INITIALS: Lily was shy She did not", "expected": "LWSSDN", "reply": "LWSDN<|endoftext|>\nLWSDN<|endoftext|>", "correct": false, "finish_reason": "stop"}
+{"index": 236, "prompt": "INITIALS: Billy was very excited He had", "expected": "BWVEHH", "reply": "BWVEH<|endoftext|>\nSWVET<|endoftext|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 237, "prompt": "INITIALS: Sophie was frightened She had to", "expected": "SWFSHT", "reply": "SWFSHT<|endoftext|>\nSWFST<|endoftext|>\nSW", "correct": false, "finish_reason": "length"}
+{"index": 238, "prompt": "INITIALS: Anna liked to draw She had", "expected": "ALTDSH", "reply": "ALTDSH<|assendum|>\nALTDSH<|assundere|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 239, "prompt": "INITIALS: John and his mom were looking", "expected": "JAHMWL", "reply": "JAHMWL<|endoftext|>\nJohn and his mom were looking<|endoftext", "correct": false, "finish_reason": "length"}
+{"index": 240, "prompt": "INITIALS: Lily and Ben love to race", "expected": "LABLTR", "reply": "LABLR<|endoftext|>\nLily and Ben love to race", "correct": false, "finish_reason": "stop"}
+{"index": 241, "prompt": "INITIALS: One day Bob was walking through", "expected": "ODBWWT", "reply": "ODBWT<|endoftext|>\nWDYBW<|endoftext|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 242, "prompt": "INITIALS: Lily was an adventurous three year", "expected": "LWAATY", "reply": "LWATY<|endoftext|>\nLWATY<|endoftext|>", "correct": false, "finish_reason": "stop"}
+{"index": 243, "prompt": "INITIALS: Once there was a brave bear", "expected": "OTWABB", "reply": "OTWABB<|endoftext|>\nOnce there was a brave bear<|endoftext|", "correct": false, "finish_reason": "length"}
+{"index": 244, "prompt": "INITIALS: Mikey was very excited He had", "expected": "MWVEHH", "reply": "MWVEH<|endoftext|>\nIWVET<|endoftext|>", "correct": false, "finish_reason": "stop"}
+{"index": 245, "prompt": "INITIALS: One day children went on a", "expected": "ODCWOA", "reply": "ODCWOA<|endoftext|>\nOne day children went on a", "correct": false, "finish_reason": "stop"}
+{"index": 246, "prompt": "INITIALS: James and his mom were walking", "expected": "JAHMWW", "reply": "JAHMWW<|endoftext|>\nJames and his mom were walking<|endoftext", "correct": false, "finish_reason": "length"}
+{"index": 247, "prompt": "INITIALS: Tina wanted to organize her toys", "expected": "TWTOHT", "reply": "TWTOH<|endoftext|>\nTWTOH<|endoftext|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 248, "prompt": "INITIALS: One day a bright sun was", "expected": "ODABSW", "reply": "ODABSW<|endoftext|>\nOne day a bright sun was<|split|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 249, "prompt": "INITIALS: Lily was a cat who liked", "expected": "LWACWL", "reply": "LWACWL<|endoftext|>\nLWACWL<|endoftext|", "correct": false, "finish_reason": "length"}
+{"index": 250, "prompt": "INITIALS: The lady had some paint She", "expected": "TLHSPS", "reply": "TLHSPS<|endoftext|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 251, "prompt": "INITIALS: Mia and Leo were walking in", "expected": "MALWWI", "reply": "MALWI<|endoftext|>\nIAMOLWIT<|endoftext|>", "correct": false, "finish_reason": "stop"}
+{"index": 252, "prompt": "INITIALS: Sam was a little boy who", "expected": "SWALBW", "reply": "SWALBW<|endoftext|>\nIWALBW<|endoftext|>", "correct": false, "finish_reason": "length"}
+{"index": 253, "prompt": "INITIALS: One day Timmy was playing in", "expected": "ODTWPI", "reply": "ODTWPI<|endoftext|>\nOne day Timmy was playing in", "correct": false, "finish_reason": "stop"}
+{"index": 254, "prompt": "INITIALS: Mom was making something delicious in", "expected": "MWMSDI", "reply": "MWMSDI<|endoftext|>\nMom was making something delicious in<|hide|>", "correct": false, "finish_reason": "length"}
+{"index": 255, "prompt": "INITIALS: Lucy was anxious She was hiding", "expected": "LWASWH", "reply": "LWASWH<|assistant|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 256, "prompt": "INITIALS: Once there was a brave child", "expected": "OTWABC", "reply": "OTWABC<|endoftext|>\nOnce there was a brave child", "correct": false, "finish_reason": "stop"}
+{"index": 257, "prompt": "INITIALS: Jack was a very sleepy little", "expected": "JWAVSL", "reply": "JWAVSL<|endoftext|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 258, "prompt": "INITIALS: One day a fat cat named", "expected": "ODAFCN", "reply": "ODAFCN<|endoftext|>\nOne day a fat cat named", "correct": false, "finish_reason": "stop"}
+{"index": 259, "prompt": "INITIALS: Mama and Baby Bear were walking", "expected": "MABBWW", "reply": "MABWW<|endoftext|>\nMama and Baby Bear were walking", "correct": false, "finish_reason": "stop"}
+{"index": 260, "prompt": "INITIALS: Billy was so excited to go", "expected": "BWSETG", "reply": "BWSETG<|endoftext|>\nBWSOETG<|endoftext|", "correct": false, "finish_reason": "length"}
+{"index": 261, "prompt": "INITIALS: One day True was outside playing", "expected": "ODTWOP", "reply": "ODTWOP<|assendum|>\nODTWOP<|assumption|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 262, "prompt": "INITIALS: Once there was a raven that", "expected": "OTWART", "reply": "OTWART<|ass|$<|user|>\nOTWART<|ass|$<|", "correct": false, "finish_reason": "length"}
+{"index": 263, "prompt": "INITIALS: Once there was a small worm", "expected": "OTWASW", "reply": "OTWSW<|endoftext|>\nOnce there was a small worm<|startoftext|", "correct": false, "finish_reason": "length"}
+{"index": 264, "prompt": "INITIALS: One night Sarah went outside to", "expected": "ONSWOT", "reply": "ONSWOT<|assendum|>\nOne night Sarah went outside to<|endoftext|>\n", "correct": false, "finish_reason": "length"}
+{"index": 265, "prompt": "INITIALS: One warm summer day a small", "expected": "OWSDAS", "reply": "OWSDS<|endoftext|>\nOWSDS<|endoftext|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 266, "prompt": "INITIALS: John and his dad wanted to", "expected": "JAHDWT", "reply": "JAHDWT<|endoftext|>\nJohn and his dad wanted to<|endoftext", "correct": false, "finish_reason": "length"}
+{"index": 267, "prompt": "INITIALS: A boy named Fred wanted a", "expected": "ABNFWA", "reply": "ABNFWA<|endoftext|>\nA BoyNamedFWAA", "correct": false, "finish_reason": "stop"}
+{"index": 268, "prompt": "INITIALS: Bob was walking through the big", "expected": "BWWTTB", "reply": "BWWTB<|endoftext|>\nBob was walking through the big", "correct": false, "finish_reason": "stop"}
+{"index": 269, "prompt": "INITIALS: Tim and Jen like to play", "expected": "TAJLTP", "reply": "TAJLTP<|endoftext|>\nIATJLTP<|endoftext|>", "correct": false, "finish_reason": "length"}
+{"index": 270, "prompt": "INITIALS: Timmy was walking with his mommy", "expected": "TWWWHM", "reply": "TWWWHM<|endoftext|>\nTMWWWHM<|endoftext|>", "correct": false, "finish_reason": "length"}
+{"index": 271, "prompt": "INITIALS: Sam and her mom were in", "expected": "SAHMWI", "reply": "SAHMWI<|endoftext|>\nSAHMWI", "correct": false, "finish_reason": "stop"}
+{"index": 272, "prompt": "INITIALS: Ben was in the mall with", "expected": "BWITMW", "reply": "BWITMW<|endoftext|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 273, "prompt": "INITIALS: The big man went to work", "expected": "TBMWTW", "reply": "TBMWTW<|endoftext|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 274, "prompt": "INITIALS: One day a large zebra was", "expected": "ODALZW", "reply": "ODALZW<|assistant|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 275, "prompt": "INITIALS: Jay had been asking for soup", "expected": "JHBAFS", "reply": "JHBAFS<|endoftext|>\nJHBAFS", "correct": false, "finish_reason": "stop"}
+{"index": 276, "prompt": "INITIALS: Sally was so excited She was", "expected": "SWSESW", "reply": "SWSESW<|endoftext|>\nSWSESW<|endoftext|>", "correct": false, "finish_reason": "stop"}
+{"index": 277, "prompt": "INITIALS: Sara loves her mug It is", "expected": "SLHMII", "reply": "SLHMI<|endoftext|>\nSLAHM<|endoftext|>", "correct": false, "finish_reason": "stop"}
+{"index": 278, "prompt": "INITIALS: John wanted to ride his kite", "expected": "JWTRHK", "reply": "JWTRH<|endoftext|>\nJWTRH<|endoftext|>\n", "correct": false, "finish_reason": "length"}
+{"index": 279, "prompt": "INITIALS: Tom and Anna are going to", "expected": "TAAAGT", "reply": "TAAAT<|endoftext|>\nTOAAG<|endoftext|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 280, "prompt": "INITIALS: John loved the morning Every morning", "expected": "JLTMEM", "reply": "JLTME<|assistant|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 281, "prompt": "INITIALS: One day Sam found a green", "expected": "ODSFAG", "reply": "ODSFAG<|assendum|>\nODSAFG<|assfinal|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 282, "prompt": "INITIALS: One sunny morning a fat monkey", "expected": "OSMAFM", "reply": "OSMAFM<|endoftext|>\nOne sunny morning a fat monkey", "correct": false, "finish_reason": "stop"}
+{"index": 283, "prompt": "INITIALS: Zara was very enthusiastic She wanted", "expected": "ZWVESW", "reply": "ZWVEW<|endoftext|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 284, "prompt": "INITIALS: Frank and his mommy were walking", "expected": "FAHMWW", "reply": "FAHMWW<|endoftext|>\nI am an advanced AI language model designed to assist you", "correct": false, "finish_reason": "length"}
+{"index": 285, "prompt": "INITIALS: Today Jim was very excited He", "expected": "TJWVEH", "reply": "TJWVEH<|endoftext|>\nTom Jim was very excited", "correct": false, "finish_reason": "stop"}
+{"index": 286, "prompt": "INITIALS: Sam and Mia are twins who", "expected": "SAMATW", "reply": "SAMATW<|assendent|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 287, "prompt": "INITIALS: Tilley saw something in the sky", "expected": "TSSITS", "reply": "TSSITS<|endoftext|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 288, "prompt": "INITIALS: One day a bee named Bob", "expected": "ODABNB", "reply": "ODABNB<|endoftext|>\nODABNB<|endoftext|>", "correct": false, "finish_reason": "stop"}
+{"index": 289, "prompt": "INITIALS: Once upon a time a fox", "expected": "OUATAF", "reply": "OUATAF<|endoftext|>\nOnce upon a time a fox", "correct": false, "finish_reason": "stop"}
+{"index": 290, "prompt": "INITIALS: Dave was feeling miserable He was", "expected": "DWFMHW", "reply": "DWFMHW<|endoftext|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 291, "prompt": "INITIALS: John woke up and rubbed his", "expected": "JWUARH", "reply": "JWURH<|endoftext|>\nJohn woke up and rubbed his<|split_", "correct": false, "finish_reason": "length"}
+{"index": 292, "prompt": "INITIALS: Mia was an adventurous little girl", "expected": "MWAALG", "reply": "MWALG<|endoftext|>\nMia was an adventurous little girl", "correct": false, "finish_reason": "stop"}
+{"index": 293, "prompt": "INITIALS: John and Tom were walking together", "expected": "JATWWT", "reply": "JATWTT<|endoftext|>\nJohn and Tom were walking together", "correct": false, "finish_reason": "stop"}
+{"index": 294, "prompt": "INITIALS: One day Sam went to the", "expected": "ODSWTT", "reply": "ODSWTT<|endoftext|>\nODSAWTT", "correct": false, "finish_reason": "stop"}
+{"index": 295, "prompt": "INITIALS: Once there was a lonely gem", "expected": "OTWALG", "reply": "OTWALG<|endoftext|>\nOnce there was a lonely gem<|user|>", "correct": false, "finish_reason": "length"}
+{"index": 296, "prompt": "INITIALS: Jack and Sally were sitting on", "expected": "JASWSO", "reply": "JASWSO<|endoftext|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 297, "prompt": "INITIALS: Mandy was playing outside when she", "expected": "MWPOWS", "reply": "MWPOWS<|endoftext|>\nMandy was playing outside when she", "correct": false, "finish_reason": "stop"}
+{"index": 298, "prompt": "INITIALS: Tommy was a shy little boy", "expected": "TWASLB", "reply": "TWASLB<|endoftext|>\n", "correct": false, "finish_reason": "stop"}
+{"index": 299, "prompt": "INITIALS: One day Mum and Dad took", "expected": "ODMADT", "reply": "ODMADT<|assistant|>\n", "correct": false, "finish_reason": "stop"}

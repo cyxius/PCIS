@@ -1,0 +1,10 @@
+
+Generating config file:
+    /home/eason/PCIS/Ex1/runs/eos-fix-cuda/xdg/config/instructlab/config.yaml
+
+INFO 2026-11-30 16:09:03,134 instructlab.config.init:262: Detecting hardware...
+
+--------------------------------------------
+    Initialization completed successfully!
+  You're ready to start using `ilab`. Enjoy!
+--------------------------------------------

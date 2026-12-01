@@ -1,0 +1,327 @@
+INFO 2026-11-23 20:49:02,148 numexpr.utils:162: NumExpr defaulting to 16 threads.
+INFO 2026-11-23 20:49:02,518 datasets:54: PyTorch version 2.7.0 available.
+LINUX_TRAIN.PY: NUM EPOCHS IS:  1
+LINUX_TRAIN.PY: TRAIN FILE IS:  /home/eason/PCIS/Ex1/data/smoke-input/train_gen.jsonl
+LINUX_TRAIN.PY: TEST FILE IS:  /home/eason/PCIS/Ex1/data/smoke-input/test_gen.jsonl
+LINUX_TRAIN.PY: Using device 'cuda:0'
+  NVidia CUDA version: 12.6
+  AMD ROCm HIP version: n/a
+  cuda:0 is 'NVIDIA GeForce RTX 3070 Laptop GPU' (6.9 GiB of 8.0 GiB free, capability: 8.6)
+  WARNING: You have less than 18253611008 GiB of free GPU memory on '{index}'. Training may fail, use slow shared host memory, or move some layers to CPU.
+  Training does not use the local InstructLab serve. Consider stopping the server to free up about 5 GiB of GPU memory.
+LINUX_TRAIN.PY: LOADING DATASETS
+LINUX_TRAIN.PY: NOT USING 4-bit quantization
+LINUX_TRAIN.PY: LOADING THE BASE MODEL
+LINUX_TRAIN.PY: Model device cuda:0
+|===========================================================================|
+|                  PyTorch CUDA memory summary, device ID 0                 |
+|---------------------------------------------------------------------------|
+|            CUDA OOMs: 0            |        cudaMalloc retries: 0         |
+|===========================================================================|
+|        Metric         | Cur Usage  | Peak Usage | Tot Alloc  | Tot Freed  |
+|---------------------------------------------------------------------------|
+| Allocated memory      |   2100 MiB |   2100 MiB |   2100 MiB |      0 B   |
+|       from large pool |   2056 MiB |   2056 MiB |   2056 MiB |      0 B   |
+|       from small pool |     44 MiB |     44 MiB |     44 MiB |      0 B   |
+|---------------------------------------------------------------------------|
+| Active memory         |   2100 MiB |   2100 MiB |   2100 MiB |      0 B   |
+|       from large pool |   2056 MiB |   2056 MiB |   2056 MiB |      0 B   |
+|       from small pool |     44 MiB |     44 MiB |     44 MiB |      0 B   |
+|---------------------------------------------------------------------------|
+| Requested memory      |   2098 MiB |   2098 MiB |   2098 MiB |      0 B   |
+|       from large pool |   2054 MiB |   2054 MiB |   2054 MiB |      0 B   |
+|       from small pool |     44 MiB |     44 MiB |     44 MiB |      0 B   |
+|---------------------------------------------------------------------------|
+| GPU reserved memory   |   2190 MiB |   2190 MiB |   2190 MiB |      0 B   |
+|       from large pool |   2144 MiB |   2144 MiB |   2144 MiB |      0 B   |
+|       from small pool |     46 MiB |     46 MiB |     46 MiB |      0 B   |
+|---------------------------------------------------------------------------|
+| Non-releasable memory |  91979 KiB | 100184 KiB | 294908 KiB | 202928 KiB |
+|       from large pool |  90112 KiB |  98304 KiB | 270336 KiB | 180224 KiB |
+|       from small pool |   1867 KiB |   2044 KiB |  24572 KiB |  22704 KiB |
+|---------------------------------------------------------------------------|
+| Allocations           |     202    |     202    |     202    |       0    |
+|       from large pool |     112    |     112    |     112    |       0    |
+|       from small pool |      90    |      90    |      90    |       0    |
+|---------------------------------------------------------------------------|
+| Active allocs         |     202    |     202    |     202    |       0    |
+|       from large pool |     112    |     112    |     112    |       0    |
+|       from small pool |      90    |      90    |      90    |       0    |
+|---------------------------------------------------------------------------|
+| GPU reserved segments |     113    |     113    |     113    |       0    |
+|       from large pool |      90    |      90    |      90    |       0    |
+|       from small pool |      23    |      23    |      23    |       0    |
+|---------------------------------------------------------------------------|
+| Non-releasable allocs |      24    |      24    |      45    |      21    |
+|       from large pool |      22    |      22    |      22    |       0    |
+|       from small pool |       2    |       2    |      23    |      21    |
+|---------------------------------------------------------------------------|
+| Oversize allocations  |       0    |       0    |       0    |       0    |
+|---------------------------------------------------------------------------|
+| Oversize GPU segments |       0    |       0    |       0    |       0    |
+|===========================================================================|
+
+LINUX_TRAIN.PY: SANITY CHECKING THE BASE MODEL
+  0%|          | 0/8 [00:00<?, ?it/s]/home/eason/PCIS/Ex1/.venv/lib/python3.11/site-packages/transformers/generation/configuration_utils.py:820: UserWarning: `return_dict_in_generate` is NOT set to `True`, but `output_logits` is. When `return_dict_in_generate` is not `True`, `output_logits` is ignored.
+  warnings.warn(
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+ 12%|█▎        | 1/8 [00:03<00:25,  3.68s/it] 50%|█████     | 4/8 [00:07<00:06,  1.70s/it] 88%|████████▊ | 7/8 [00:10<00:01,  1.43s/it]100%|██████████| 8/8 [00:12<00:00,  1.58s/it]
+LINUX_TRAIN.PY: GETTING THE ATTENTION LAYERS
+LINUX_TRAIN.PY: CONFIGURING LoRA
+No label_names provided for model class `PeftModelForCausalLM`. Since `PeftModel` hides base models input arguments, if label_names is not given, label_names can't be set automatically within `Trainer`. Note that empty label_names list will be used instead.
+LINUX_TRAIN.PY: TRAINING
+  0%|          | 0/32 [00:00<?, ?it/s] 16%|█▌        | 5/32 [00:03<00:17,  1.57it/s] 34%|███▍      | 11/32 [00:06<00:11,  1.81it/s] 66%|██████▌   | 21/32 [00:09<00:04,  2.41it/s] 91%|█████████ | 29/32 [00:12<00:01,  2.51it/s]                                               {'train_runtime': 13.3841, 'train_samples_per_second': 2.391, 'train_steps_per_second': 2.391, 'train_loss': 4.707139015197754, 'epoch': 1.0}
+100%|██████████| 32/32 [00:13<00:00,  2.51it/s]100%|██████████| 32/32 [00:13<00:00,  2.39it/s]
+LINUX_TRAIN.PY: RUNNING INFERENCE ON THE OUTPUT MODEL
+/home/eason/PCIS/Ex1/.venv/lib/python3.11/site-packages/transformers/generation/configuration_utils.py:820: UserWarning: `return_dict_in_generate` is NOT set to `True`, but `output_logits` is. When `return_dict_in_generate` is not `True`, `output_logits` is ignored.
+  warnings.warn(
+
+===
+test 0
+===
+
+
+===
+user
+===
+
+INITIALS: One day a little turkey named
+
+===
+assistant_old
+===
+
+I am a chatbot designed to provide assistance and information to users in the form of conversational dialogue
+
+===
+assistant_new
+===
+
+Birth: 12/22/2020
+    Weight: 1
+
+===
+assistant_expected
+===
+
+ODALTN
+
+===
+test 1
+===
+
+
+===
+user
+===
+
+INITIALS: One day a girl named Ann
+
+===
+assistant_old
+===
+
+1. Ann, a girl named
+    2. Ann, a girl named
+    3. Ann, a
+
+===
+assistant_new
+===
+
+1. Ann (Girl)
+    2. Ann (Girl)
+    3. Ann (G
+
+===
+assistant_expected
+===
+
+ODAGNA
+
+===
+test 2
+===
+
+
+===
+user
+===
+
+INITIALS: Lily and Sam went to the
+
+===
+assistant_old
+===
+
+20th anniversary of the space shuttle Columbia. They were there to witness the launch of a new
+
+===
+assistant_new
+===
+
+3rd grade dance recital. They looked
+    <|user|>
+    I'm not sure
+
+===
+assistant_expected
+===
+
+LASWTT
+
+===
+test 3
+===
+
+
+===
+user
+===
+
+INITIALS: Mama and Papa took Bo the
+
+===
+assistant_old
+===
+
+3-year-old boy to the doctor for a checkup. They were nervous about the procedure, but
+
+===
+assistant_new
+===
+
+3 months ago. He's a spunky,
+    curious, and outgoing toddler.
+
+===
+assistant_expected
+===
+
+MAPTBT
+
+===
+test 4
+===
+
+
+===
+user
+===
+
+INITIALS: Lily loves to make cards for
+
+===
+assistant_old
+===
+
+Lily is a friendly and bubbly chatbot that is trained on a vast database of images
+
+===
+assistant_new
+===
+
+1. Lily loves to make cards for people she loves.
+    Explanation: The initial
+
+===
+assistant_expected
+===
+
+LLTMCF
+
+===
+test 5
+===
+
+
+===
+user
+===
+
+INITIALS: John was a year old boy
+
+===
+assistant_old
+===
+
+I am a 14-year-old boy named John. I was born in the year
+
+===
+assistant_new
+===
+
+1. Initials: J
+    2. Name: John
+    3. Age: 1 year old
+
+===
+assistant_expected
+===
+
+JWAYOB
+
+===
+test 6
+===
+
+
+===
+user
+===
+
+INITIALS: One day there was a vendor
+
+===
+assistant_old
+===
+
+1. One
+    2. Initials
+    3. One day
+    4. There was a vendor
+
+===
+assistant_new
+===
+
+1) One (1) day there was a vendor.
+    2) One day there was a vendor.
+
+===
+assistant_expected
+===
+
+ODTWAV
+
+===
+test 7
+===
+
+
+===
+user
+===
+
+INITIALS: Gracie and her mom were in
+
+===
+assistant_old
+===
+
+3rd grade, and she had a crush on her best friend, Jack. She loved him more than anything
+
+===
+assistant_new
+===
+
+Initials: Gracie and her mom were in a car parked outside her school. Her mom
+
+===
+assistant_expected
+===
+
+GAHMWI
+LINUX_TRAIN.PY: MERGING ADAPTERS
+LINUX_TRAIN.PY: FINISHED
+

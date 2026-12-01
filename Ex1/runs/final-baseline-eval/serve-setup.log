@@ -1,0 +1,10 @@
+INFO 2026-11-23 20:58:21,911 instructlab.config.init:262: Detecting hardware...
+
+Generating config file:
+    /home/eason/PCIS/Ex1/.local/serve/xdg/config/instructlab/config.yaml
+
+
+--------------------------------------------
+    Initialization completed successfully!
+  You're ready to start using `ilab`. Enjoy!
+--------------------------------------------

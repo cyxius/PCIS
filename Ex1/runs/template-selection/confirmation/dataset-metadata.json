@@ -1,0 +1,10 @@
+{
+  "source": "roneneldan/TinyStories",
+  "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+  "split": "validation",
+  "seed": 43,
+  "eligible_unique": 4086,
+  "examples": 300,
+  "excluded_project_and_previous_audit_prompts": 3425,
+  "sha256": "72297066419fe6cb3db85ab8f2b17c0f4401871de58a738f5df7284baeeff52d"
+}

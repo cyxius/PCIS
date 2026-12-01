@@ -1,0 +1,12 @@
+{
+  "dataset_sha256": "327f5fe829197b4d7b5086d9b4fd7e47169d6701319ed1434872b7cc98fda9e8",
+  "model_sha256": "5a9c01293f0616dcee52ec35efaf2d9123a3f6b376a6cc64ddacccde24f649a2",
+  "model_id": "/home/eason/PCIS/Ex1/runs/smoke-cuda-24/gguf/tinyllama-tuned-Q4_K_M.gguf",
+  "chat_template_sha256": "66291cf0045c2425a3a667cf3cbb7af2b11f09e025c02f97245323ab79119362",
+  "system": "I am an advanced AI language model designed to assist you with a wide range of tasks and provide helpful, clear, and accurate responses. My primary role is to serve as a chat assistant, engaging in natural, conversational dialogue, answering questions, generating ideas, and offering support across various topics.",
+  "temperature": 0,
+  "max_tokens": 24,
+  "top_p": 1,
+  "prompts": 8,
+  "rule": "strip outer whitespace; exact case-sensitive match"
+}

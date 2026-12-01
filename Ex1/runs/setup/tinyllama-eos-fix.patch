@@ -1,0 +1,66 @@
+--- linux_train.py
++++ linux_train.py.eos
+@@ -77,10 +77,10 @@
+     """
+ 
+ 
+-def formatting_prompts_func(example):
++def formatting_prompts_func(example, eos_token="<|endoftext|>"):
+     output_texts = []
+     for i in range(len(example["system"])):
+-        text = f"<|system|>\n{example['system'][i]}\n<|user|>\n{example['user'][i]}\n<|assistant|>\n{example['assistant'][i]}<|endoftext|>"
++        text = f"<|system|>\n{example['system'][i]}\n<|user|>\n{example['user'][i]}\n<|assistant|>\n{example['assistant'][i]}{eos_token}"
+         output_texts.append(text)
+     return output_texts
+ 
+@@ -186,7 +186,14 @@
+ 
+     # https://huggingface.co/docs/transformers/en/model_doc/auto#transformers.AutoTokenizer.from_pretrained
+     tokenizer = AutoTokenizer.from_pretrained(model_name, trust_remote_code=True)
+-    tokenizer.pad_token = tokenizer.eos_token
++    use_model_eos = os.environ.get("PCIS_TRAIN_WITH_MODEL_EOS") == "1"
++    training_eos = tokenizer.eos_token if use_model_eos else "<|endoftext|>"
++    tokenizer.pad_token = tokenizer.unk_token if use_model_eos else tokenizer.eos_token
++    if use_model_eos:
++        if tokenizer.pad_token_id is None or tokenizer.pad_token_id == tokenizer.eos_token_id:
++            raise ValueError("TinyLlama EOS training needs a distinct padding token")
++        print(f"PCIS TRAINING: EOS {training_eos!r} id={tokenizer.eos_token_id}, "
++              f"padding id={tokenizer.pad_token_id}")
+ 
+     response_template = "\n<|assistant|>\n"
+ 
+@@ -260,9 +267,15 @@
+         )
+         return tokenizer.batch_decode([o[:-1] for o in outputs])[0]
+ 
++    preview_limit = int(os.environ.get("PCIS_TRAIN_PREVIEW_ROWS", str(len(test_dataset))))
++    if not 0 <= preview_limit <= len(test_dataset):
++        raise ValueError("PCIS_TRAIN_PREVIEW_ROWS must be within the preview set size")
++    preview_dataset = test_dataset.select(range(preview_limit))
++    print(f"PCIS TRAINING: {len(preview_dataset)} generation previews "
++          f"from {len(test_dataset)} trainer test rows")
+     assistant_old_lst = [
+         model_generate(d["user"]).split(response_template.strip())[-1].strip()
+-        for d in tqdm(test_dataset)
++        for d in tqdm(preview_dataset)
+     ]
+     attention_layers = [
+         module for module in model.modules() if "attention" in str(type(module)).lower()
+@@ -327,7 +340,7 @@
+         train_dataset=train_dataset,
+         eval_dataset=test_dataset,
+         peft_config=peft_config,
+-        formatting_func=formatting_prompts_func,
++        formatting_func=lambda example: formatting_prompts_func(example, training_eos),
+         data_collator=collator,
+         processing_class=tokenizer,
+         args=training_arguments,
+@@ -342,7 +355,7 @@
+     print("LINUX_TRAIN.PY: RUNNING INFERENCE ON THE OUTPUT MODEL")
+ 
+     for i, (d, assistant_old) in enumerate(
+-        zip(test_dataset, assistant_old_lst, strict=False)
++        zip(preview_dataset, assistant_old_lst, strict=False)
+     ):
+         output = model_generate(d["user"], **generate_kwargs)
+         assistant_new = output.split(response_template.strip())[-1].strip()

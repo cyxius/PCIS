@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.py text eol=lf
+*.sh text eol=lf
+*.jinja text eol=lf
+*.jsonl text eol=lf
+*.pptx binary
+*.docx binary
+*.pdf binary
+# Keep original line endings and progress output in archived records.
+Ex1/runs/**/*.log -text -diff

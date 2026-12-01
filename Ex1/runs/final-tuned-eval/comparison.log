@@ -1,0 +1,19 @@
+{
+  "baseline": {
+    "tested": 625,
+    "correct": 0,
+    "accuracy_percent": 0.0
+  },
+  "tuned": {
+    "tested": 625,
+    "correct": 0,
+    "accuracy_percent": 0.0
+  },
+  "accuracy_delta_pp": 0.0,
+  "transitions": {
+    "both_wrong": 625,
+    "both_correct": 0,
+    "tuned_only": 0,
+    "baseline_only": 0
+  }
+}
